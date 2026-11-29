@@ -2,7 +2,7 @@
 
 ## 基本信息
 
-- 作者：Raphael Götz、Christoph Sendner、Nico Ruck、Mohamadreza Rostami、Alexandra Dmitrienko、Ahmad Sadeghi
+- 作者：Raphael Götz、Christoph Sendner、Nico Ruck、Mohamadreza Rostami、A. Dmitrienko、Ahmad Sadeghi
 - 发表日期：2025-05-05
 - 会议/期刊：IEEE International Symposium on Hardware Oriented Security and Trust
 - 主分类：RISC-V 处理器 Fuzzing

@@ -1,5 +1,142 @@
 [
   {
+    "abstract": "SHA-256 of the PDF of this edition: 3f2e25ef7f58dab817280dcc6c5090bf6d287f15be3068981760631ed31247da",
+    "analysis": {},
+    "authors": [
+      "Forrest Landry"
+    ],
+    "categories": [],
+    "content_hash": "26d7290d84d84985c485fc7d8657b7fc699ffcc12ad6ddfaa2eb845fb8c98cae",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.67291/tpbl6367",
+    "evidence_level": "abstract",
+    "exclusion_reason": "missing object-method conjunction",
+    "first_seen": "2026-11-29",
+    "id": "openalex-w7239402838",
+    "included": false,
+    "last_seen": "2026-11-29",
+    "matched_queries": [
+      "OpenAlex: memory consistency checker processor trace"
+    ],
+    "pdf_url": "https://doi.org/10.67291/tpbl6367",
+    "primary_category": "",
+    "published": "2026-11-22",
+    "relevance_reasons": [
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 0,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Computer science",
+      "Artificial intelligence",
+      "Measure (data warehouse)",
+      "Identification (biology)",
+      "Feature (linguistics)",
+      "Term (time)",
+      "Component (thermodynamics)",
+      "Set (abstract data type)",
+      "Work (physics)",
+      "Mathematics"
+    ],
+    "source_id": "https://openalex.org/W7239402838",
+    "title": "The Framework and the Eighteen Measures: The Standard, in Full, with Scoring Apparatus",
+    "title_key": "the framework and the eighteen measures the standard in full with scoring apparatus",
+    "updated": "2026-11-26",
+    "url": "https://doi.org/10.67291/tpbl6367",
+    "venue": "未记录"
+  },
+  {
+    "abstract": "The proliferation of large language models (LLMs) and Artificial Intelligence (AI) in real-world applications has heightened the need for systematic, safety-oriented deployment frameworks. Existing approaches typically prioritize the construction of datasets and risk cards around the LLM and AI architecture itself, yet they provide scant consideration for the specific use-case that drives model selection. This omission is problematic because any practical AI deployment begins with a detailed use-case description that informs the assessment of contextual hazards. In this paper, we introduce a structured pipeline that, given a use-case, automatically produces a tailored dataset and an accompanying risk card. The process ensures that identified risks are tightly coupled to the use-case, and it offers traceable evidence from peer-reviewed literature to substantiate each risk to use-case relationship. Prior claim-verification methods (FActScore, FactReasoner) have been validated for factual claims. Risk-relevance is a hypothetical claim about possible harm, and whether evidence retrieval can meaningfully assess such claims remains untested. Literature-Informed Testbed for Mapping Use-cases and Synthesizing (LITMUS) risk cards are the first systematic attempt to characterize this adaptation. We evaluated the pipeline using the MIT Risk Taxonomy and achieved a 0.91 F1-score with a list of 320 samples from the benchmark risk dataset that was considered. These results demonstrate the effectiveness of our approach in generating robust, evidence-based risk assessments for LLM deployments.",
+    "analysis": {},
+    "authors": [
+      "Seshu Tirupathi",
+      "Elizabeth M. Daly",
+      "Radu Marinescu",
+      "Javier Carnerero Cano",
+      "Yannis Belkhiter"
+    ],
+    "categories": [],
+    "content_hash": "db4af0f542cf7575253a836f48a40f1486cad1b38349a563592f88d8df01542b",
+    "curation_status": "excluded",
+    "evidence_level": "abstract",
+    "exclusion_reason": "verification/fuzzing method: verification, litmus; missing object-method conjunction",
+    "first_seen": "2026-11-29",
+    "id": "arxiv-2611-29034v2",
+    "included": false,
+    "last_seen": "2026-11-29",
+    "matched_queries": [
+      "((all:\"memory consistency\" OR all:RVWMO OR all:litmus) AND (all:verification OR all:checker OR all:fuzzing)) AND (cat:cs.CR OR cat:cs.AR OR cat:cs.DC OR cat:cs.SE OR cat:eess.SY)"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.29034v2",
+    "primary_category": "",
+    "published": "2026-11-21",
+    "relevance_reasons": [
+      "verification/fuzzing method: verification, litmus",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "arXiv",
+    "source_categories": [
+      "cs.CL",
+      "cs.SE"
+    ],
+    "source_id": "2611.29034v2",
+    "title": "LITMUS - Literature Informed Testbed for Mapping Usecases and Synthesizing Risk-Cards",
+    "title_key": "litmus literature informed testbed for mapping usecases and synthesizing risk cards",
+    "updated": "2026-11-24",
+    "url": "http://arxiv.org/abs/2611.29034v2",
+    "venue": "arXiv"
+  },
+  {
+    "abstract": "Closing the final 5%-15% of code and functional coverage remains a major schedule bottleneck in silicon tapeouts. Existing LLM-based coverage closure loops feed raw uncovered RTL lines or branches directly into iterative prompts, failing on industrial subsystems due to: (1) token and context explosion from querying thousands of correlated holes independently; (2) illegal stimulus that violates cross-signal invariants and yields dirty coverage; and (3) unsafe exclusion hallucination on structurally unreachable dead code. We present ARGUS (Autonomous Reachability & Guided Unified Stimulus), a specification-grounded, dual-regime coverage closure and formal exclusion synthesis engine. ARGUS mines microarchitectural specs and SystemVerilog Assertions into a formal Block Contract (C), then runs adaptive Macro-Clustering vs. Micro-Surgery triage gated by a per-module hole-density threshold (tau): dense modules collapse correlated holes into root-cause mode, FSM, and backpressure clusters, while sparse modules use AST and loop-domain reachability to separate reachable corners from provably unreachable invariants. Directed tests pair with bit-exact golden scoreboards, and unreachable invariants emit tool-native .el exclusions with formal proofs. Across five core benchmarks -- three open-source LowRISC OpenTitan IPs (uart_core, i2c_core, aes_cipher_core) and two commercial AI accelerator Tensor Layout Converter datapaths (53 SV modules, 376,127 coverage points) -- plus a 2,626-module industrial interconnect subsystem, ARGUS triages 2,626 modules in 0.265 s, cuts token usage by 27.2x to >180x, achieves zero dirty merges via 3-step sanity gating, and reaches 99.32%-100.0% effective coverage with 0 false exclusions across 21,071+ proven exclusions.",
+    "analysis": {},
+    "authors": [
+      "Veni Mohan"
+    ],
+    "categories": [
+      "Coverage, Oracles & Fuzzing Methodology"
+    ],
+    "content_hash": "4e7b6eacc2f64b50eb053b1f02468c02c530c23e6331bee7b85af884be3b66fa",
+    "curation_status": "excluded",
+    "evidence_level": "abstract",
+    "exclusion_reason": "hardware/processor object: microarchitectural, rtl, verilog, systemverilog; missing object-method conjunction",
+    "first_seen": "2026-11-29",
+    "id": "arxiv-2611-26815v1",
+    "included": false,
+    "last_seen": "2026-11-29",
+    "matched_queries": [
+      "((all:RTL OR all:Verilog OR all:SystemVerilog) AND (all:fuzzing OR all:\"directed testing\")) AND (cat:cs.CR OR cat:cs.AR OR cat:cs.DC OR cat:cs.SE OR cat:eess.SY)"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.26815v1",
+    "primary_category": "Coverage, Oracles & Fuzzing Methodology",
+    "published": "2026-11-19",
+    "relevance_reasons": [
+      "hardware/processor object: microarchitectural, rtl, verilog, systemverilog",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "arXiv",
+    "source_categories": [
+      "cs.AR",
+      "cs.SE"
+    ],
+    "source_id": "2611.26815v1",
+    "title": "Specification-Grounded Adaptive Triage and Formal Invariant Exclusion Synthesis for Autonomous Silicon Coverage Closure",
+    "title_key": "specification grounded adaptive triage and formal invariant exclusion synthesis for autonomous silicon coverage closure",
+    "updated": "2026-11-19",
+    "url": "http://arxiv.org/abs/2611.26815v1",
+    "venue": "arXiv"
+  },
+  {
     "abstract": "A legged robot can learn to walk inside a learned simulator: a neural network that predicts the robot's next state and is run forward on its own predictions. They are usually trained and checked one step ahead, although a policy uses them for a hundred steps or more. We audit one published system end to end, without a GPU: the dynamics model of the Robotic World Model (RWM) for the ANYmal D quadruped, and the uncertainty estimate of its follow-up, RWM-U. We rebuilt the model to match the released code's outputs, losses and gradients exactly, measured 101 trained simulators, 200 compressed copies and 38 simulators of three other architectures, and trained policies inside simulators that we tested in a hand-built MuJoCo model of the robot. Training on the model's own rollouts beat one-step training at 368 steps on all ten held-out episodes (registered), although one-step training was better one step ahead. One-step checks therefore misjudge design choices: pruning 30% of the weights kept 90% of the model's skill one step ahead and 39% at 2 s. Ensemble disagreement ranked rollout error well (Spearman +0.90 at 100 steps), yet covered 4.6% of outcomes at one sigma, against 68% for a calibrated estimate, as each network's own variance collapses under the implemented loss. Two checks that need no recorded future ranked some pools of simulators well, but neither was shown better than 8-step error in a primary test. At the robot level, accuracy has not predicted walking: all 18 fine-tuned copies we tested predicted better than the released model one and eight steps ahead, yet 13 gave failing policies, and registered tests of whether any check ranks simulators by their policies were not settled. In a secondary test, running the authors' policy inside each simulator ranked them well. We also report nine of our own claims that we withdrew. Scope: one robot, one gait, simulated data, no hardware.",
     "analysis": {},
     "authors": [
@@ -94,6 +231,76 @@
     "venue": "arXiv"
   },
   {
+    "abstract": "Decompilation aims to recover high-level, compilable, and semantically equivalent code from binaries. Traditional decompilers produce pseudo-C that is difficult to read and does not compile, while the recent LLM-assisted approaches generate readable, but semantically incorrect code. LLM-aided iterative recovery is an emerging branch of research, but prior works rely on supplied test suites for semantic recovery. In this work, we present Chisel, a test suite-free framework to iteratively recover source code from Ghidra-derived pseudo-C. Chisel uses simple yet effective feedback from a compiler (static analysis) and a coverage-guided fuzzer (differential analysis), augmented by rich observables for grounded divergence detection and feedback, cross-iteration divergence memory, and best candidate retention. We systematically evaluate Chisel for compilation and semantic recovery, feedback oracle soundness, and iteration overhead on 120 ExeBench functions compiled for the x86-64 architecture, across four optimizations (O0-O3), in both stripped and unstripped variants, using the open-weight Gemma4:31b LLM. Chisel, with all recommended features, achieves an average of 96.1% re-compilability and 79.8% re-executability rates at an average of 2.1 iterations. Significantly, Chisel recovers 26% of first-generation execution errors. At the same time, Chisel’s feedback oracle falsely accepts only 9.4% candidates. Lastly, Chisel performs significantly better than two recent prior work on LLM-assisted decompilation.",
+    "analysis": {},
+    "authors": [
+      "Varun Kohli",
+      "N Raghava",
+      "Biplab Sikdar",
+      "Dinil Mon Divakaran"
+    ],
+    "categories": [
+      "Coverage, Oracles & Fuzzing Methodology"
+    ],
+    "content_hash": "d3f8ef0096fc78455e620155db6a51333500bebc7a707fcdbcbbc1ba4b66e48c",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.1145/3847158.3847388",
+    "evidence_level": "abstract",
+    "exclusion_reason": "verification/fuzzing method: fuzz, coverage-guided; missing object-method conjunction",
+    "first_seen": "2026-11-29",
+    "id": "openalex-w7204765249",
+    "included": false,
+    "last_seen": "2026-11-29",
+    "matched_queries": [
+      "OpenAlex: CPU fuzzing hardware verification",
+      "OpenAlex: processor hardware sanitizer fuzzing"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2608.27981",
+    "primary_category": "Coverage, Oracles & Fuzzing Methodology",
+    "published": "2026-11-15",
+    "relevance_reasons": [
+      "verification/fuzzing method: fuzz, coverage-guided",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 2,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Computer science",
+      "Oracle",
+      "Chisel",
+      "Programming language",
+      "Code (set theory)",
+      "Source code",
+      "Overhead (engineering)",
+      "Divergence (linguistics)",
+      "Compiler",
+      "Algorithm",
+      "Parallel computing",
+      "Simple (philosophy)",
+      "Test case",
+      "Semantics (computer science)",
+      "Control flow",
+      "Test data",
+      "Theoretical computer science",
+      "Iterative refinement",
+      "Iterative method",
+      "Computer engineering",
+      "Metric (unit)",
+      "Optimizing compiler",
+      "Test (biology)",
+      "PL/SQL"
+    ],
+    "source_id": "https://openalex.org/W7204765249",
+    "title": "CHISEL-ing Back Source Code with AI-enabled Iterative Recovery",
+    "title_key": "chisel ing back source code with ai enabled iterative recovery",
+    "updated": "2026-11-28",
+    "url": "https://doi.org/10.1145/3847158.3847388",
+    "venue": "未记录"
+  },
+  {
     "abstract": "Hardware teams increasingly ask large language models (LLMs) to review register-transfer level (RTL) code, yet it is unclear whether a model can tell a correct module from a buggy one without simulating it. We introduce RTLReviewBench, a benchmark of 114 matched pairs of buggy and correct Verilog modules. Each pair shares one specification, most buggy modules are real failures of LLM code generators, and every label is confirmed by simulation. Evaluating 12 commercial and open-weight models, we find a consistent asymmetry: reviewers rarely accept buggy code but often reject correct code, producing more than five false rejections for every missed bug. Synthetic mutants hide part of the problem: on the same designs, models miss far fewer injected bugs than real ones. Asking a model to reason before it commits to a verdict sharply reduces false rejections for weaker reviewers, and a controlled ablation shows that where the reasoning appears in the output matters more than the instruction to reason, whereas sampling and majority voting do not help. A blinded audit further shows that some correct \"buggy\" verdicts rest on false technical claims. We release the benchmark, a harder split for future models, all model responses, and the evaluation code at https://github.com/yasirmahmud/RTLReviewBench",
     "analysis": {},
     "authors": [
@@ -145,7 +352,7 @@
       "Umang Mathur"
     ],
     "categories": [],
-    "content_hash": "f36e13d2dcfa50b5996cdf43ebcc0d6ff4c90329ac6801d4f23d4ab2b9349146",
+    "content_hash": "b1078121cfe23f951f3c5c8c2d6f4f8fc8a62e7af495e73e7880d887a61bb8a9",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3828523.3857050",
     "evidence_level": "abstract",
@@ -153,7 +360,7 @@
     "first_seen": "2026-11-22",
     "id": "openalex-w4417142959",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: CPU fuzzing hardware verification",
       "OpenAlex: multicore processor fuzzing shared memory",
@@ -169,7 +376,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 3,
+    "seen_count": 4,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -202,7 +409,7 @@
     "source_id": "https://openalex.org/W4417142959",
     "title": "Instrumentation Optimization for Practical Dynamic Race Detection",
     "title_key": "instrumentation optimization for practical dynamic race detection",
-    "updated": "2026-11-17",
+    "updated": "2026-11-24",
     "url": "https://doi.org/10.1145/3828523.3857050",
     "venue": "未记录"
   },
@@ -223,7 +430,7 @@
       "Yu Huang"
     ],
     "categories": [],
-    "content_hash": "0ff650c3f1f36602ede371170052f35c8ac9c108fa173cd7f1f0154916211c00",
+    "content_hash": "7fbeea3c49026b6b6869f0b7fc439daf2f235e0cbbb61e00d75c4ac094409b9e",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3828523.3857055",
     "evidence_level": "abstract",
@@ -231,7 +438,7 @@
     "first_seen": "2026-11-22",
     "id": "openalex-w7221075094",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: CPU fuzzing hardware verification",
       "OpenAlex: processor fuzzer automatic bug injection"
@@ -245,7 +452,7 @@
     "relevance_score": 0,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 2,
+    "seen_count": 3,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -268,7 +475,7 @@
     "source_id": "https://openalex.org/W7221075094",
     "title": "NosRacer: Dynamic Detection of Race Conditions in On-Device Network Operating Systems",
     "title_key": "nosracer dynamic detection of race conditions in on device network operating systems",
-    "updated": "2026-11-17",
+    "updated": "2026-11-24",
     "url": "https://doi.org/10.1145/3828523.3857055",
     "venue": "未记录"
   },
@@ -971,7 +1178,7 @@
     "categories": [
       "Benchmarks, Bug Injection & Artifacts"
     ],
-    "content_hash": "166111459f996255edb8628b5714b89a1b3c5a428e4b97dcd06c0c439afd7789",
+    "content_hash": "535686fc6caf258a0d020b72e4e9389d9be9bdae8371a2c5b689c47bfff99dc3",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3857307.3857308",
     "evidence_level": "abstract",
@@ -979,7 +1186,7 @@
     "first_seen": "2026-11-01",
     "id": "openalex-w7220679572",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: RISC-V processor fuzzing",
       "OpenAlex: RISC-V processor verification benchmark artifact",
@@ -996,7 +1203,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 6,
+    "seen_count": 7,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -1023,7 +1230,7 @@
     "source_id": "https://openalex.org/W7220679572",
     "title": "Attestable Audit: Property-Based Attestation for Proprietary Workloads without Artifact Disclosure",
     "title_key": "attestable audit property based attestation for proprietary workloads without artifact disclosure",
-    "updated": "2026-11-20",
+    "updated": "2026-11-24",
     "url": "https://doi.org/10.1145/3857307.3857308",
     "venue": "Hardware and Architectural Support for Security and Privacy"
   },
@@ -1953,7 +2160,7 @@
       "Dean Sullivan"
     ],
     "categories": [],
-    "content_hash": "b5a42b2c0ea346f34d156aeacfc654f7e8358dfac4f5a882749f2df3ceb42d96",
+    "content_hash": "cc6cdbc7de7863969108bead4492b49cd3a803959403d6f8809d5bb5d9485248",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3842651.3843185",
     "evidence_level": "abstract",
@@ -1961,7 +2168,7 @@
     "first_seen": "2026-10-08",
     "id": "openalex-w7207660843",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: processor fuzzing coverage guided RTL"
     ],
@@ -1976,7 +2183,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 5,
+    "seen_count": 6,
     "source": "OpenAlex",
     "source_categories": [
       "Firmware",
@@ -2014,7 +2221,7 @@
     "source_id": "https://openalex.org/W7207660843",
     "title": "From Silicon to Boot Code: Extending Automated Program Repair to Firmware-Layer Security Workarounds",
     "title_key": "from silicon to boot code extending automated program repair to firmware layer security workarounds",
-    "updated": "2026-11-21",
+    "updated": "2026-11-25",
     "url": "https://doi.org/10.1145/3842651.3843185",
     "venue": "未记录"
   },
@@ -5394,7 +5601,7 @@
       "Zhe Jiang"
     ],
     "categories": [],
-    "content_hash": "005b64be71279e2c1d1c72de87794ce1161ed80c74ee66d2be27cb86896b57b8",
+    "content_hash": "7fb9fd96ebac98358553039a058ec4a782f857886fc4df5f048d9d4f61252a30",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3770743.3804273",
     "evidence_level": "abstract",
@@ -5402,7 +5609,7 @@
     "first_seen": "2026-11-08",
     "id": "openalex-w7172559937",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: RISC-V RTL fuzzing differential testing",
       "OpenAlex: transient execution RTL fuzzing"
@@ -5417,7 +5624,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 4,
+    "seen_count": 5,
     "source": "OpenAlex",
     "source_categories": [
       "Debugging",
@@ -5443,7 +5650,7 @@
     "source_id": "https://openalex.org/W7172559937",
     "title": "Prelude: Priming-Guided State Reconstruction for Efficient FPGA Processor Debugging",
     "title_key": "prelude priming guided state reconstruction for efficient fpga processor debugging",
-    "updated": "2026-11-21",
+    "updated": "2026-11-23",
     "url": "https://doi.org/10.1145/3770743.3804273",
     "venue": "ACM/IEEE Design Automation Conference (DAC)"
   },
@@ -5460,7 +5667,7 @@
     "categories": [
       "Coverage, Oracles & Fuzzing Methodology"
     ],
-    "content_hash": "ef94748db81bd220d5d6b3896436c24e8b075ccda2a82824eb7dfcc000242de8",
+    "content_hash": "ce377c76e34bb1ed40a8d3186aee1f9ce1bb6079c4bd4dd62326a6cd78c6c441",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3770743.3804000",
     "evidence_level": "abstract",
@@ -5468,7 +5675,7 @@
     "first_seen": "2026-11-08",
     "id": "openalex-w7155400373",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: microarchitectural path coverage processor fuzzing"
     ],
@@ -5482,7 +5689,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 3,
+    "seen_count": 4,
     "source": "OpenAlex",
     "source_categories": [
       "Fuzz testing",
@@ -5516,7 +5723,7 @@
     "source_id": "https://openalex.org/W7155400373",
     "title": "Stateful Embedded Fuzzing Using Peripheral-Accurate SystemC Virtual Prototypes",
     "title_key": "stateful embedded fuzzing using peripheral accurate systemc virtual prototypes",
-    "updated": "2026-11-21",
+    "updated": "2026-11-24",
     "url": "https://doi.org/10.1145/3770743.3804000",
     "venue": "ACM/IEEE Design Automation Conference (DAC)"
   },
@@ -5537,7 +5744,7 @@
     "categories": [
       "Microarchitectural Security Testing"
     ],
-    "content_hash": "81fe8d9b123f38c947fb9624c0cc9daafe4b12e856705b2de8ceb15895288268",
+    "content_hash": "5c575beca31a7ff7555df883e95059a85d19aa9e551799ec59e1ccf97c31a3c6",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3770743.3804180",
     "evidence_level": "abstract",
@@ -5545,7 +5752,7 @@
     "first_seen": "2026-11-15",
     "id": "openalex-w7225409023",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: microarchitectural timing vulnerability fuzzing",
       "OpenAlex: multicore processor fuzzing shared memory"
@@ -5561,7 +5768,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 3,
+    "seen_count": 4,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -5585,7 +5792,7 @@
     "source_id": "https://openalex.org/W7225409023",
     "title": "PMU-Faker: The Apparently Harmless Performance Monitoring Unit Events are Actually Harmful",
     "title_key": "pmu faker the apparently harmless performance monitoring unit events are actually harmful",
-    "updated": "2026-11-21",
+    "updated": "2026-11-24",
     "url": "https://doi.org/10.1145/3770743.3804180",
     "venue": "ACM/IEEE Design Automation Conference (DAC)"
   },
@@ -5815,7 +6022,7 @@
       "Nuha Omran Abokhdair"
     ],
     "categories": [],
-    "content_hash": "494bb0217357e3307c263f44ee296585b0e72530cdcb0209dab094321dc6508d",
+    "content_hash": "234b4e5b6ff9876244d03891ad46eba47631731cfe19162c5598572dcb59c651",
     "curation_status": "excluded",
     "doi": "",
     "evidence_level": "abstract",
@@ -5823,7 +6030,7 @@
     "first_seen": "2026-10-15",
     "id": "openalex-w7221238228",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: multicore processor fuzzing shared memory"
     ],
@@ -5837,7 +6044,7 @@
     "relevance_score": 1,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 4,
+    "seen_count": 5,
     "source": "OpenAlex",
     "source_categories": [
       "Hypervisor",
@@ -5876,7 +6083,7 @@
     "source_id": "https://openalex.org/W7221238228",
     "title": "Performance and Architectural Analysis of MINIX 3 and Ubuntu Linux: Implications for Isolation and Trusted Computing Base",
     "title_key": "performance and architectural analysis of minix 3 and ubuntu linux implications for isolation and trusted computing base",
-    "updated": "2026-11-16",
+    "updated": "2026-11-23",
     "url": "https://openalex.org/W7221238228",
     "venue": "مجلة صرمان للعلوم والتقنية"
   },
@@ -6605,7 +6812,7 @@
       "Peter Wägemann"
     ],
     "categories": [],
-    "content_hash": "f6a13b262cf290501b5c6212a1844dbaa480064e3bad913e0a5bd21c9fd88209",
+    "content_hash": "49cf1bf2c118b0ddfa984e669f48fc8b3c493ec79d8ccad2aa79dfc7c8bc299a",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.25593/open-fau-3465",
     "evidence_level": "abstract",
@@ -6613,7 +6820,7 @@
     "first_seen": "2026-10-08",
     "id": "openalex-w7214468885",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: microarchitectural path coverage processor fuzzing"
     ],
@@ -6626,7 +6833,7 @@
     "relevance_score": 0,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 5,
+    "seen_count": 6,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -6643,7 +6850,7 @@
     "source_id": "https://openalex.org/W7214468885",
     "title": "Embedded Systems Under Resource Limits",
     "title_key": "embedded systems under resource limits",
-    "updated": "2026-11-20",
+    "updated": "2026-11-25",
     "url": "https://doi.org/10.25593/open-fau-3465",
     "venue": "未记录"
   },
@@ -7438,7 +7645,7 @@
       "Tanvir Ahmed Khan"
     ],
     "categories": [],
-    "content_hash": "0fe36fe114ca7f39b7d186e9968a0a4c01b2f674309f5e6d089283170e862407",
+    "content_hash": "ca20a6f6f4ec30d6d5b251b954f51c19341ff477ec144be2129fb1a8be75dc5a",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1109/sp63933.2026.00231",
     "evidence_level": "abstract",
@@ -7446,7 +7653,7 @@
     "first_seen": "2026-11-08",
     "id": "openalex-w7166891569",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: multicore processor fuzzing shared memory"
     ],
@@ -7460,7 +7667,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 3,
+    "seen_count": 4,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -7477,7 +7684,7 @@
     "source_id": "https://openalex.org/W7166891569",
     "title": "NanoTag: Systems Support for Efficient Byte-Granular Overflow Detection on ARM MTE",
     "title_key": "nanotag systems support for efficient byte granular overflow detection on arm mte",
-    "updated": "2026-11-21",
+    "updated": "2026-11-24",
     "url": "https://doi.org/10.1109/sp63933.2026.00231",
     "venue": "IEEE Symposium on Security and Privacy (S&P)"
   },
@@ -8384,7 +8591,7 @@
       "Yang Zhao"
     ],
     "categories": [],
-    "content_hash": "babc64f73a7701097f9dad7a8003236a12c3aed0709a019fcdc78dc50ec320a5",
+    "content_hash": "0f962cb53082a39caa9d41c05e1006dbf1b655dcb008d126fcabce8169889099",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1109/asp-dac66049.2026.11420358",
     "evidence_level": "abstract",
@@ -8392,7 +8599,7 @@
     "first_seen": "2026-10-15",
     "id": "openalex-w7134990248",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: transient execution RTL fuzzing"
     ],
@@ -8405,7 +8612,7 @@
     "relevance_score": 0,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 5,
+    "seen_count": 6,
     "source": "OpenAlex",
     "source_categories": [
       "Bridging (networking)",
@@ -8427,7 +8634,7 @@
     "source_id": "https://openalex.org/W7134990248",
     "title": "HDLxGraph: Bridging Large Language Models and HDL Repositories via HDL Graph Databases",
     "title_key": "hdlxgraph bridging large language models and hdl repositories via hdl graph databases",
-    "updated": "2026-11-21",
+    "updated": "2026-11-25",
     "url": "https://doi.org/10.1109/asp-dac66049.2026.11420358",
     "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)"
   },
@@ -12075,7 +12282,7 @@
       "Bryan Bonnici"
     ],
     "categories": [],
-    "content_hash": "e438ad52e74f42e1a7ebdcbcd202ffb0d280e5faf2e0fe8553660737ee2ca14c",
+    "content_hash": "5f0f7fb7a7f7455b79b54b0a9eff94ea46551e9cf391c25d8af00c8888a2910d",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.32920/ryerson.14655987",
     "evidence_level": "abstract",
@@ -12083,7 +12290,7 @@
     "first_seen": "2026-09-08",
     "id": "openalex-w4244531942",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: multi-hart RISC-V fuzzing"
     ],
@@ -12096,7 +12303,7 @@
     "relevance_score": 0,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 5,
+    "seen_count": 6,
     "source": "OpenAlex",
     "source_categories": [
       "Exoskeleton",
@@ -12118,7 +12325,7 @@
     "source_id": "https://openalex.org/W4244531942",
     "title": "Design and development of hardware platform for fully-assistive lower leg exoskeleton",
     "title_key": "design and development of hardware platform for fully assistive lower leg exoskeleton",
-    "updated": "2026-11-17",
+    "updated": "2026-11-25",
     "url": "https://doi.org/10.32920/ryerson.14655987",
     "venue": "未记录"
   },
@@ -12701,7 +12908,7 @@
       "Kevin R. B. Butler"
     ],
     "categories": [],
-    "content_hash": "a387a4796eb3c6252855202c0164f9fc6014c0f65be1a147ab7ac4cb00ff4f05",
+    "content_hash": "b15dbc2d51e29cc4901eb19538bf9ea5b3b40d1be42236cc8fd5193d5b4c84db",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1109/sp.2019.00041",
     "evidence_level": "abstract",
@@ -12709,7 +12916,7 @@
     "first_seen": "2026-07-22",
     "id": "openalex-w2974742226",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: multi-hart RISC-V fuzzing"
     ],
@@ -12723,7 +12930,7 @@
     "relevance_score": 1,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 11,
+    "seen_count": 12,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -12748,7 +12955,7 @@
     "source_id": "https://openalex.org/W2974742226",
     "title": "LBM: A Security Framework for Peripherals within the Linux Kernel",
     "title_key": "lbm a security framework for peripherals within the linux kernel",
-    "updated": "2026-11-21",
+    "updated": "2026-11-25",
     "url": "https://doi.org/10.1109/sp.2019.00041",
     "venue": "IEEE Symposium on Security and Privacy (S&P)"
   },

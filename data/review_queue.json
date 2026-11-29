@@ -1,5 +1,46 @@
 [
   {
+    "abstract": "SystemC models of register-transfer level (RTL) designs are used for virtual platforms, firmware bring-up and simulation without a commercial license, and more of them now come from translators and language models. A wrong model usually compiles, and it usually agrees with the RTL. SystemVerilog evaluates an 8-bit sum in 8 bits while C++ evaluates it in 64, so a translation that forgets one truncation keeps a carry the RTL drops, and only inputs near the top of the range show it. I built svcc, an open-source SystemVerilog-to-SystemC converter, and my first check of its output read the generated C++ with SystemVerilog's rules. That check passed two wrong models. The check that replaced it gives the generated header the meaning C++17 and SystemC give it and turns undefined behavior into proof obligations. It prints what it read as SystemVerilog with every width change explicit, then proves that equivalent to a netlist of the source by induction over registers matched by name. On 50 author-written designs it proves 45 and reports 5 as outside its model. In a mutation experiment it accepted none of the 17 mutants that compiled SystemC showed to be wrong. Of 2,184 modules from 16 open-source code bases, 1,185 conversions match Verilator in random co-simulation and the check proves 600 of them. The same runs found defects in the front end, in svcc and in Verilator.",
+    "analysis": {},
+    "authors": [
+      "Mayur Kubavat"
+    ],
+    "categories": [],
+    "content_hash": "535a2a5638d82fc256fccc5927d98125d22963d7139fddab89c9e36fd34cd641",
+    "curation_status": "review",
+    "evidence_level": "abstract",
+    "exclusion_reason": "",
+    "first_seen": "2026-11-29",
+    "id": "arxiv-2611-31674v1",
+    "included": false,
+    "last_seen": "2026-11-29",
+    "matched_queries": [
+      "((all:\"bug injection\" OR all:mutant OR all:\"mutation testing\") AND (all:processor OR all:RTL OR all:hardware)) AND (cat:cs.CR OR cat:cs.AR OR cat:cs.DC OR cat:cs.SE OR cat:eess.SY)"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.31674v1",
+    "primary_category": "",
+    "published": "2026-11-23",
+    "relevance_reasons": [
+      "hardware/processor object: rtl, verilog, systemverilog",
+      "verification/fuzzing method: validation"
+    ],
+    "relevance_score": 4,
+    "relevance_tier": "C",
+    "scope": "review",
+    "seen_count": 1,
+    "source": "arXiv",
+    "source_categories": [
+      "cs.AR",
+      "cs.LO"
+    ],
+    "source_id": "2611.31674v1",
+    "title": "Translation Validation of SystemVerilog-to-SystemC RTL Conversion by Reading the Generated C++",
+    "title_key": "translation validation of systemverilog to systemc rtl conversion by reading the generated c",
+    "updated": "2026-11-23",
+    "url": "http://arxiv.org/abs/2611.31674v1",
+    "venue": "arXiv"
+  },
+  {
     "abstract": "As LLM agents increasingly generate RTL alongside the tests and reviews that validate it, self-generated evidence is a weak foundation for trustworthy hardware. We present our seven-stage verification-gated workflow, evolved during a post-quantum design port, in which a gate counts only if shown able to fail on negative controls and fault mutants, and reviewer agents audit work before commit. We then audit this evidence with tool-selected netlist mutants, flaw replays, and formal checks. The flow ported an ML-KEM-768/ML-DSA-65 accelerator to a 300 MHz Zynq UltraScale+ key-custody card: all six operations are byte-exact on the board, and it passes all 85 interface-applicable NIST ACVP cases (of 285) and 484 ML-DSA known answers. However, passing module tests overstate the verification strength. Across three RTL modules, existing simulation gates kill only 76% of 399 tool-selected netlist mutants; specification-derived tests guided by the survivors raise the fresh-draw decapsulation kill rate from 48% to 74%. In pre-registered single-model replays on flaws invisible to known-answer tests, undirected whole-design review catches two verifier flaws in only 3/6 and 1/6 sessions, whereas module-scoped review catches every known flaw in all 54 sessions. Even scoped review detects planted key-custody flaws in only 3/20 sessions, whereas formal checks (one added for the replay) flag every one. In this study, trustworthy agentic hardware needed author-independent mutants for test gates, module-level scoping for LLM review, and formal checks for custody invariants.",
     "analysis": {},
     "authors": [
@@ -106,7 +147,7 @@
     "categories": [
       "Multi-Hart, Memory Consistency & Cache Coherence"
     ],
-    "content_hash": "3797346c2a7ec113fb89ecc284cc8b0e0e22baf8620be25daf9560cd3cb16961",
+    "content_hash": "e160344e59451bb1e79434eb7ab1b99f74e52cde48ac036391a8b1177005d2f6",
     "curation_status": "review",
     "doi": "https://doi.org/10.1145/3828523.3857079",
     "evidence_level": "abstract",
@@ -114,7 +155,7 @@
     "first_seen": "2026-11-22",
     "id": "openalex-w7230136790",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: CPU fuzzing hardware verification",
       "OpenAlex: RISC-V processor fuzzing",
@@ -132,7 +173,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 5,
+    "seen_count": 6,
     "source": "OpenAlex",
     "source_categories": [
       "Static analysis",
@@ -149,7 +190,7 @@
     "source_id": "https://openalex.org/W7230136790",
     "title": "MBCheck: Practical Static Analysis Framework for Detecting Memory Ordering Violations under WMM",
     "title_key": "mbcheck practical static analysis framework for detecting memory ordering violations under wmm",
-    "updated": "2026-11-21",
+    "updated": "2026-11-22",
     "url": "https://doi.org/10.1145/3828523.3857079",
     "venue": "未记录"
   },
@@ -889,7 +930,7 @@
     "venue": "未记录"
   },
   {
-    "abstract": "The Performance Monitoring Unit (PMU) is a significant hardware module of modern processors. Previous studies have disclosed numerous hidden PMU events. However, their underlying microarchitectural semantics remain unexplored, which largely limit their utilization.",
+    "abstract": "The Performance Monitoring Unit (PMU) is a significant hardware module of modern processors. Previous studies have disclosed numerous hidden PMU events. However, their underlying microarchitectural semantics remain unexplored, which largely limit their utilization. This paper proposes a reverse engineering framework for deeply understanding the microarchitectural semantics of hidden PMU events. For demonstration, we successfully utilize the framework to reveal microarchitectural behaviors of branch-related events and discover a hidden pattern of UMask Combination in Intel CPUs. Based on the reverse-engineering results, we implement a PMU-based covert channel for Spectre-v1 in SGX and enable a high-precision website fingerprinting attack under resource-constrained conditions.",
     "analysis": {},
     "authors": [
       "Yihao Yang",
@@ -901,7 +942,7 @@
       "Dongsheng Wang"
     ],
     "categories": [],
-    "content_hash": "4156ca3b74f06f3aa294409a1cb4405eff34daeec9ea96d36561eb658547fb78",
+    "content_hash": "bd6d9908371b905cc630626c2bca49f3afabe2f9cf5437631c99594e2eeaf865",
     "curation_status": "review",
     "doi": "https://doi.org/10.1145/3770743.3804084",
     "evidence_level": "abstract",
@@ -909,7 +950,7 @@
     "first_seen": "2026-10-29",
     "id": "openalex-w7223234250",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: microarchitectural path coverage processor fuzzing"
     ],
@@ -917,13 +958,13 @@
     "primary_category": "",
     "published": "2026-07-26",
     "relevance_reasons": [
-      "hardware/processor object: processor, microarchitectural",
+      "hardware/processor object: processor, cpu, microarchitectural",
       "verification/fuzzing method: validation"
     ],
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 4,
+    "seen_count": 5,
     "source": "OpenAlex",
     "source_categories": [
       "Reverse engineering",
@@ -942,7 +983,7 @@
     "source_id": "https://openalex.org/W7223234250",
     "title": "Seeing the Unseen: Reverse Engineering Hidden PMU Events by Differential Analysis and Simulation Validation",
     "title_key": "seeing the unseen reverse engineering hidden pmu events by differential analysis and simulation validation",
-    "updated": "2026-11-21",
+    "updated": "2026-11-24",
     "url": "https://doi.org/10.1145/3770743.3804084",
     "venue": "ACM/IEEE Design Automation Conference (DAC)"
   },
@@ -961,7 +1002,7 @@
       "Dongsheng Wang"
     ],
     "categories": [],
-    "content_hash": "d048feadf7938f5590a5e3ffe33e88ff3fd0ddfb352612e6f6ba9c5337d7ee33",
+    "content_hash": "409622942ed8186c45b4c2dc9b25f3e0509c438dc2fe49f33b1d0b6c5b434864",
     "curation_status": "review",
     "doi": "https://doi.org/10.1145/3770743.3804173",
     "evidence_level": "abstract",
@@ -969,7 +1010,7 @@
     "first_seen": "2026-11-15",
     "id": "openalex-w7225430343",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: microarchitectural timing vulnerability fuzzing"
     ],
@@ -983,7 +1024,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 2,
+    "seen_count": 3,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -1002,7 +1043,7 @@
     "source_id": "https://openalex.org/W7225430343",
     "title": "Thrend: Mitigating Counting Thread-based Fine-grained Timing on Arm and Apple CPUs",
     "title_key": "thrend mitigating counting thread based fine grained timing on arm and apple cpus",
-    "updated": "2026-11-21",
+    "updated": "2026-11-24",
     "url": "https://doi.org/10.1145/3770743.3804173",
     "venue": "ACM/IEEE Design Automation Conference (DAC)"
   },
@@ -1335,7 +1376,7 @@
     "categories": [
       "Coverage, Oracles & Fuzzing Methodology"
     ],
-    "content_hash": "f48d07a49cede8696ed318a3f0c39666ffee0e52dd2354392a615c91c5aeec1d",
+    "content_hash": "9144040873c394ef46f99f7a4f9e6de5fa63fe266a6c1d0dd3395644c4ca6479",
     "curation_status": "review",
     "doi": "https://doi.org/10.1145/3721133",
     "evidence_level": "abstract",
@@ -1343,7 +1384,7 @@
     "first_seen": "2026-11-22",
     "id": "openalex-w4408070679",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: multi-hart RISC-V fuzzing"
     ],
@@ -1357,7 +1398,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 1,
+    "seen_count": 2,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -1370,7 +1411,7 @@
     "source_id": "https://openalex.org/W4408070679",
     "title": "DeepVerifier: Learning to Update Test Sequences for Coverage-Guided Verification",
     "title_key": "deepverifier learning to update test sequences for coverage guided verification",
-    "updated": "2026-11-20",
+    "updated": "2026-11-25",
     "url": "https://doi.org/10.1145/3721133",
     "venue": "ACM Transactions on Design Automation of Electronic Systems"
   },
@@ -1839,14 +1880,14 @@
       "Yi-Nan Xu",
       "Sa Wang",
       "Dan Tang",
-      "Ning-Hui Sun",
+      "N. Sun",
       "Yun-Gang Bao"
     ],
     "categories": [
       "RTL & SoC Hardware Fuzzing",
       "Coverage, Oracles & Fuzzing Methodology"
     ],
-    "content_hash": "0bc5ae4f3686f56ddd5739fb5c491968b1c484e4ea76f02ac571cfd9822ba24f",
+    "content_hash": "2d3643cdc92b28ccb7c95299ac735a8788af55cb5addf1b94d6306e5fbd7eb93",
     "curation_status": "review",
     "doi": "https://doi.org/10.1145/3649329.3655911",
     "evidence_level": "abstract",
@@ -1854,7 +1895,7 @@
     "first_seen": "2026-09-29",
     "id": "semantic-scholar-3384a28e7725e1c79de3a613d8f603af7c5c5770",
     "included": false,
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "Semantic Scholar: CPU fuzzing hardware verification"
     ],
@@ -1868,7 +1909,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 2,
+    "seen_count": 3,
     "source": "Semantic Scholar",
     "source_categories": [
       "Computer Science"
@@ -2073,13 +2114,13 @@
       "Yujia Liu",
       "Mo-Yao Huang",
       "Shuo Wang",
-      "Yier Jin",
+      "Yi-Er Jin",
       "Dean Sullivan"
     ],
     "categories": [
       "Coverage, Oracles & Fuzzing Methodology"
     ],
-    "content_hash": "75fae783440437987bdfacc30420d41bb7df064e4b8b426fc8c9c44ff37e9a0f",
+    "content_hash": "75db5d6257e422b6cf325a0721e0db44f927c2ebd883e533506cb87c06c61f27",
     "curation_status": "review",
     "doi": "https://doi.org/10.1109/HOST55342.2024.10545377",
     "evidence_level": "abstract",
@@ -2087,7 +2128,7 @@
     "first_seen": "2026-07-22",
     "id": "arxiv-2311-09532v1",
     "included": false,
-    "last_seen": "2026-09-29",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "((all:processor OR all:CPU) AND (all:fuzzing OR all:\"coverage-guided\") AND (all:RTL OR all:hardware)) AND (cat:cs.CR OR cat:cs.AR OR cat:cs.DC OR cat:cs.SE OR cat:eess.SY)",
       "Semantic Scholar: CPU fuzzing hardware verification"
@@ -2102,7 +2143,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 2,
+    "seen_count": 3,
     "source": "arXiv",
     "source_categories": [
       "Computer Science"
@@ -2174,7 +2215,7 @@
     "categories": [
       "Multi-Hart, Memory Consistency & Cache Coherence"
     ],
-    "content_hash": "8b43c0cdca12f2d3d5501d8c5c05baefb3c4d274c197f92325b68d835725ffda",
+    "content_hash": "de7093c2b79bc2817e7234fe30e8785cf9eaa94d54db8b3b7313ff6d4c5e32ec",
     "curation_status": "review",
     "doi": "https://doi.org/10.1145/3579371.3589087",
     "evidence_level": "abstract",
@@ -2182,7 +2223,7 @@
     "first_seen": "2026-07-22",
     "id": "openalex-w4380881120",
     "included": false,
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "matched_queries": [
       "OpenAlex: RVWMO litmus testing verification"
     ],
@@ -2196,7 +2237,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 10,
+    "seen_count": 11,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -2231,7 +2272,7 @@
     "source_id": "https://openalex.org/W4380881120",
     "title": "Imprecise Store Exceptions",
     "title_key": "imprecise store exceptions",
-    "updated": "2026-11-20",
+    "updated": "2026-11-25",
     "url": "https://doi.org/10.1145/3579371.3589087",
     "venue": "Proceedings - International Symposium on Computer Architecture/Proceedings"
   },

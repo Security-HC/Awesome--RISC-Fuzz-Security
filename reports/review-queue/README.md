@@ -1,9 +1,10 @@
 # 待人工复核
 
-共 70 篇。该列表不进入主 README。
+共 71 篇。该列表不进入主 README。
 
 | 日期 | 论文 | 分数 | 自动判断依据 |
 |---|---|---:|---|
+| 2026-11-23 | [Translation Validation of SystemVerilog-to-SystemC RTL Conversion by Reading the Generated C++](http://arxiv.org/abs/2611.31674v1) | 4 | hardware/processor object: rtl, verilog, systemverilog；verification/fuzzing method: validation |
 | 2026-11-19 | [From FIPS to FPGA with LLM Agents: Measuring What Tests and Reviews Miss in Post-Quantum Cryptographic Hardware](http://arxiv.org/abs/2611.25339v1) | 4 | hardware/processor object: rtl；verification/fuzzing method: verification |
 | 2026-11-18 | [MicroAssert: Microarchitecture-Aware Structured Assertion Generation for CPU Verification](http://arxiv.org/abs/2611.24872v1) | 4 | hardware/processor object: risc-v, cpu, microarchitecture, microarchitectural；verification/fuzzing method: coverage-guided, verification, mutation testing |
 | 2026-11-14 | [MBCheck: Practical Static Analysis Framework for Detecting Memory Ordering Violations under WMM](https://doi.org/10.1145/3828523.3857079) | 4 | hardware/processor object: risc-v, cpu；verification/fuzzing method: litmus |
@@ -21,7 +22,7 @@
 | 2026-07-30 | [Brain-Connectivity Modelling and Cognitive-State Discovery using Quantum Topological Data Analysis for Explainable Neuroinformatics](https://doi.org/10.62311/nesx/rb1jy-978-81-689097-9-3) | 4 | hardware/processor object: soc；verification/fuzzing method: validation |
 | 2026-07-28 | [Timelines Over Tokens](https://doi.org/10.31979/etd.ewrn-xhac) | 4 | hardware/processor object: soc；verification/fuzzing method: validation |
 | 2026-07-28 | [RThermaL](https://doi.org/10.31979/etd.x48p-hs5d) | 4 | hardware/processor object: processor, rtl, verilog；verification/fuzzing method: validation |
-| 2026-07-26 | [Seeing the Unseen: Reverse Engineering Hidden PMU Events by Differential Analysis and Simulation Validation](https://doi.org/10.1145/3770743.3804084) | 4 | hardware/processor object: processor, microarchitectural；verification/fuzzing method: validation |
+| 2026-07-26 | [Seeing the Unseen: Reverse Engineering Hidden PMU Events by Differential Analysis and Simulation Validation](https://doi.org/10.1145/3770743.3804084) | 4 | hardware/processor object: processor, cpu, microarchitectural；verification/fuzzing method: validation |
 | 2026-07-26 | [Thrend: Mitigating Counting Thread-based Fine-grained Timing on Arm and Apple CPUs](https://doi.org/10.1145/3770743.3804173) | 4 | hardware/processor object: cpu；verification/fuzzing method: fuzz |
 | 2026-07-15 | [nSim-RV: A Reproducible RISC-V Framework for Scheduler-Aware Timing Scalability Under Increasing Task Concurrency](https://doi.org/10.3390/computers15070447) | 4 | hardware/processor object: risc-v, processor；verification/fuzzing method: validation |
 | 2026-07-05 | [EquivFusion: Unifying Hardware Equivalence Checking from Algorithms to Netlists via MLIR](https://doi.org/10.1145/3803437.3806400) | 4 | hardware/processor object: verilog；verification/fuzzing method: verification, formal verification |
