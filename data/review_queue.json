@@ -942,7 +942,7 @@
       "Dongsheng Wang"
     ],
     "categories": [],
-    "content_hash": "bd6d9908371b905cc630626c2bca49f3afabe2f9cf5437631c99594e2eeaf865",
+    "content_hash": "7176d726d50198c0789a20be7400e86f40f87cfabfe26904d627048d2205bbbe",
     "curation_status": "review",
     "doi": "https://doi.org/10.1145/3770743.3804084",
     "evidence_level": "abstract",
@@ -950,7 +950,7 @@
     "first_seen": "2026-10-29",
     "id": "openalex-w7223234250",
     "included": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "matched_queries": [
       "OpenAlex: microarchitectural path coverage processor fuzzing"
     ],
@@ -964,7 +964,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 5,
+    "seen_count": 6,
     "source": "OpenAlex",
     "source_categories": [
       "Reverse engineering",
@@ -983,7 +983,7 @@
     "source_id": "https://openalex.org/W7223234250",
     "title": "Seeing the Unseen: Reverse Engineering Hidden PMU Events by Differential Analysis and Simulation Validation",
     "title_key": "seeing the unseen reverse engineering hidden pmu events by differential analysis and simulation validation",
-    "updated": "2026-11-24",
+    "updated": "2026-12-01",
     "url": "https://doi.org/10.1145/3770743.3804084",
     "venue": "ACM/IEEE Design Automation Conference (DAC)"
   },
@@ -1002,7 +1002,7 @@
       "Dongsheng Wang"
     ],
     "categories": [],
-    "content_hash": "409622942ed8186c45b4c2dc9b25f3e0509c438dc2fe49f33b1d0b6c5b434864",
+    "content_hash": "70a7d1b081981af4a372b926069cc33280100819b1022029fddd37c630ac4620",
     "curation_status": "review",
     "doi": "https://doi.org/10.1145/3770743.3804173",
     "evidence_level": "abstract",
@@ -1010,7 +1010,7 @@
     "first_seen": "2026-11-15",
     "id": "openalex-w7225430343",
     "included": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "matched_queries": [
       "OpenAlex: microarchitectural timing vulnerability fuzzing"
     ],
@@ -1024,7 +1024,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 3,
+    "seen_count": 4,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -1043,7 +1043,7 @@
     "source_id": "https://openalex.org/W7225430343",
     "title": "Thrend: Mitigating Counting Thread-based Fine-grained Timing on Arm and Apple CPUs",
     "title_key": "thrend mitigating counting thread based fine grained timing on arm and apple cpus",
-    "updated": "2026-11-24",
+    "updated": "2026-12-01",
     "url": "https://doi.org/10.1145/3770743.3804173",
     "venue": "ACM/IEEE Design Automation Conference (DAC)"
   },
@@ -2215,7 +2215,7 @@
     "categories": [
       "Multi-Hart, Memory Consistency & Cache Coherence"
     ],
-    "content_hash": "de7093c2b79bc2817e7234fe30e8785cf9eaa94d54db8b3b7313ff6d4c5e32ec",
+    "content_hash": "4c88b96c43fc34cc7a93325076a1088885f8ddcdf766d1560b199882d2556edf",
     "curation_status": "review",
     "doi": "https://doi.org/10.1145/3579371.3589087",
     "evidence_level": "abstract",
@@ -2223,7 +2223,7 @@
     "first_seen": "2026-07-22",
     "id": "openalex-w4380881120",
     "included": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "matched_queries": [
       "OpenAlex: RVWMO litmus testing verification"
     ],
@@ -2237,7 +2237,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 11,
+    "seen_count": 12,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -2272,7 +2272,7 @@
     "source_id": "https://openalex.org/W4380881120",
     "title": "Imprecise Store Exceptions",
     "title_key": "imprecise store exceptions",
-    "updated": "2026-11-25",
+    "updated": "2026-11-30",
     "url": "https://doi.org/10.1145/3579371.3589087",
     "venue": "Proceedings - International Symposium on Computer Architecture/Proceedings"
   },

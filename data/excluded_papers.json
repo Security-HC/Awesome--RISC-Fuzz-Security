@@ -1,5 +1,263 @@
 [
   {
+    "abstract": "Key Content Findings should be expressed as evidencebased contributory statements describing a condition, how it influ enced work and the risk that followed. Support each statement and retain unresolved alternatives. \"Human error\" or \"policy not followed\" may prompt inquiry, but neither explains why events unfolded as they did. A transfer omission illustrates the distinction as a hypothetical reflection, not a reported event: if a changed medicine is omitted from a transfer list, inquiry would examine workflow conditions, information gaps and interfaces, and consider what patients, families and receiving staff could add. Safety actions should address evidenced system issues and reduce reliance on memory where feasible. Consider redesign, simplification and appropriate engineering controls. Training and policy may be necessary, but are often insufficient alone. An action hierarchy can guide selection, while local testing remains essential. Action strength and completion both matter. In one observational analysis at a single US academic centre, 67 events generated 148 actions during 2020-2021; completion was tracked through 2023. The stated findings do not demonstrate outcome benefit. A hypothetical redesign might test explicit responsibility, acknowledgment and escalation with users to close a transfer loop. These are candidate design elements, not universally proven solutions. Codesign and test actions in real or simulated work, considering inequality, feasibility, acceptability, cost, effectiveness and sustainability. Check for delays, workload and access barriers, and adapt or abandon actions when needed. Assign each action an owner with authority and resources, a deadline and a review date. Leaders should remove barriers and document decisions to reject proposed actions. Evaluation should examine effects, not completion alone. Define eligibility, numerator and denominator, sampling period and collection method; assess use, effectiveness and unintended effects, since counts alone are insufficient. Share findings, uncertainty and action progress with those affected, invite feedback, examine similar events across services and reassess as work conditions evolve. Repeated investigation without improvement should be avoided. References",
+    "analysis": {},
+    "authors": [],
+    "categories": [],
+    "content_hash": "a732de58c4962a1f3fc9f9222968eb8a711d93203368430b94a6855a29e57023",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.67501/tmla.5cqps.2026.proceedings",
+    "evidence_level": "abstract",
+    "exclusion_reason": "missing object-method conjunction",
+    "first_seen": "2026-12-01",
+    "id": "openalex-w7240947091",
+    "included": false,
+    "last_seen": "2026-12-01",
+    "matched_queries": [
+      "OpenAlex: memory consistency checker processor trace"
+    ],
+    "pdf_url": "https://conference.tmlapublishing.uk/api/download/TMLA-5th-Conference-Proceedings-v2_6b2d0cc2.pdf",
+    "primary_category": "",
+    "published": "2026-11-30",
+    "relevance_reasons": [
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 0,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Patient safety",
+      "Medicine",
+      "Quality (philosophy)",
+      "Health care",
+      "Medical emergency",
+      "Patient care",
+      "Nursing",
+      "MEDLINE",
+      "Quality management",
+      "Event (particle physics)"
+    ],
+    "source_id": "https://openalex.org/W7240947091",
+    "title": "Proceedings of the 5th International Conference on Healthcare Quality and Patient Safety",
+    "title_key": "proceedings of the 5th international conference on healthcare quality and patient safety",
+    "updated": "2026-12-01",
+    "url": "https://doi.org/10.67501/tmla.5cqps.2026.proceedings",
+    "venue": "未记录"
+  },
+  {
+    "abstract": "AI-assisted research has entered a stage in which the central question is not only whether systems can generate hypotheses, run experiments, or produce manuscripts, but whether their scientific claims are calibrated to the evidence that supports them. This Perspective-style paper develops a conceptual and methodological framework for evidence-licensed claims in AI-assisted research. Motivated by representative routes including specialized scientific foundation models, LLM research assistants, multi-agent co-scientists, AI Scientist pipelines, mathematical discovery agents, and self-driving laboratories, it represents AI-assisted research as five operators: hypothesis generation, model-mediated consequence derivation, external validation, belief update, and claim calibration. The central claim is that calibration is not merely cautious wording but a mechanism for managing scientific assertion rights: evidence licenses some forms of speech and withholds others. The paper distinguishes linguistic, consequence-based, interventional, and evidence-licensed semantics; defines the claim-evidence gap and epistemic debt; and treats minimal structural reconstruction across heterogeneous outputs as an upward form of claim calibration. AISim-Cal is included as an illustrative synthetic dynamics exercise, not as an empirical forecast or benchmark. The resulting principles are: no claim without license, validation does not determine claim level, and automation amplifies the need for calibration. Reliable AI-assisted research is therefore evaluated as a loop that generates hypotheses, derives testable consequences, accepts independent adjudication, updates beliefs, and outputs only evidence-licensed claims.",
+    "analysis": {},
+    "authors": [
+      "Hongmin Li"
+    ],
+    "categories": [],
+    "content_hash": "cc97e0cf80542d28bcdc5f6400a1eb3e1181db4dd46392a03f1ebd300df44872",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.66977/xsci.2611.005v",
+    "evidence_level": "abstract",
+    "exclusion_reason": "verification/fuzzing method: validation; missing object-method conjunction",
+    "first_seen": "2026-12-01",
+    "id": "openalex-w7166831674",
+    "included": false,
+    "last_seen": "2026-12-01",
+    "matched_queries": [
+      "OpenAlex: cache coherence directed test generation",
+      "OpenAlex: cache coherence transition coverage verification"
+    ],
+    "pdf_url": "https://xsci.com/preprint/doi/10.66977/xsci.2611.005v.pdf",
+    "primary_category": "",
+    "published": "2026-11-29",
+    "relevance_reasons": [
+      "verification/fuzzing method: validation",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 2,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Assertion",
+      "Computer science",
+      "Foundation (evidence)",
+      "Epistemology",
+      "Calibration",
+      "Management science",
+      "Empirical evidence",
+      "Mechanism (biology)",
+      "Empirical research",
+      "Conceptual framework",
+      "Scientific discovery",
+      "Automation",
+      "Control (management)",
+      "Class (philosophy)",
+      "Data science",
+      "Identification (biology)",
+      "Artificial intelligence",
+      "Sociology of scientific knowledge",
+      "Foundationalism",
+      "Philosophy of science",
+      "Operations research",
+      "Belief revision",
+      "Component (thermodynamics)"
+    ],
+    "source_id": "https://openalex.org/W7166831674",
+    "title": "The Calibration Turn in AI-Assisted Research: A Conceptual and Methodological Framework for Evidence-Licensed Claims",
+    "title_key": "the calibration turn in ai assisted research a conceptual and methodological framework for evidence licensed claims",
+    "updated": "2026-12-01",
+    "url": "https://doi.org/10.66977/xsci.2611.005v",
+    "venue": "未记录"
+  },
+  {
+    "abstract": "SHA-256 of the PDF of this edition: cd0cecc6f24da6b8ddde0bae65516c71f3629327944400c21aa7e55e5abb8b15",
+    "analysis": {},
+    "authors": [
+      "Forrest Landry"
+    ],
+    "categories": [],
+    "content_hash": "428d5f7d492fbe12427dd75ec92df4673c3bd5080df2de12298f5813e557d7c5",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.67291/hdhj8250",
+    "evidence_level": "abstract",
+    "exclusion_reason": "missing object-method conjunction",
+    "first_seen": "2026-12-01",
+    "id": "openalex-w7240946010",
+    "included": false,
+    "last_seen": "2026-12-01",
+    "matched_queries": [
+      "OpenAlex: cache coherence directed test generation"
+    ],
+    "pdf_url": "https://doi.org/10.67291/hdhj8250",
+    "primary_category": "",
+    "published": "2026-11-29",
+    "relevance_reasons": [
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 0,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Sociology",
+      "Epistemology",
+      "Engineering ethics",
+      "Field (mathematics)",
+      "Social science",
+      "Work (physics)",
+      "Political science",
+      "Perspective (graphical)",
+      "Government (linguistics)",
+      "Law"
+    ],
+    "source_id": "https://openalex.org/W7240946010",
+    "title": "Evolution, Design, and the Ethics of the Possible: Seventeen Essays on Technology, Nature, and the Gap Between Capability and Wisdom",
+    "title_key": "evolution design and the ethics of the possible seventeen essays on technology nature and the gap between capability and wisdom",
+    "updated": "2026-12-01",
+    "url": "https://doi.org/10.67291/hdhj8250",
+    "venue": "未记录"
+  },
+  {
+    "abstract": "SHA-256 of the PDF of this edition: ada211acbadb09dc489cbe736d2f932c9c1e6730dc90517710f032dee2fe00d4",
+    "analysis": {},
+    "authors": [
+      "Forrest Landry"
+    ],
+    "categories": [],
+    "content_hash": "819e56983ee43adae2a8b65a841c4cc7e55b8352daced5892ade97f06b9871dd",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.67291/kpdr3296",
+    "evidence_level": "abstract",
+    "exclusion_reason": "missing object-method conjunction",
+    "first_seen": "2026-12-01",
+    "id": "openalex-w7240925834",
+    "included": false,
+    "last_seen": "2026-12-01",
+    "matched_queries": [
+      "OpenAlex: memory consistency checker processor trace"
+    ],
+    "pdf_url": "https://doi.org/10.67291/kpdr3296",
+    "primary_category": "",
+    "published": "2026-11-29",
+    "relevance_reasons": [
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 0,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Computer science",
+      "Epistemology",
+      "Work (physics)",
+      "Sociology",
+      "Perspective (graphical)",
+      "Artificial intelligence",
+      "Field (mathematics)",
+      "Measure (data warehouse)",
+      "Engineering",
+      "Psychology"
+    ],
+    "source_id": "https://openalex.org/W7240925834",
+    "title": "The Instruments of Choice: Five Essays on Why Our Tools for Choosing Together No Longer Fit",
+    "title_key": "the instruments of choice five essays on why our tools for choosing together no longer fit",
+    "updated": "2026-12-01",
+    "url": "https://doi.org/10.67291/kpdr3296",
+    "venue": "未记录"
+  },
+  {
+    "abstract": "SHA-256 of the PDF of this edition: eff63057e65e708b2e113ee3aabed118e11488158baf90ec4e6286bee604b4d4",
+    "analysis": {},
+    "authors": [
+      "Forrest Landry"
+    ],
+    "categories": [],
+    "content_hash": "a045df1f7452563002d804d4d545a8193f8d50edae3736f226a12afcd4f58f85",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.67291/gfrg8034",
+    "evidence_level": "abstract",
+    "exclusion_reason": "missing object-method conjunction",
+    "first_seen": "2026-12-01",
+    "id": "openalex-w7240928703",
+    "included": false,
+    "last_seen": "2026-12-01",
+    "matched_queries": [
+      "OpenAlex: memory consistency checker processor trace"
+    ],
+    "pdf_url": "https://doi.org/10.67291/gfrg8034",
+    "primary_category": "",
+    "published": "2026-11-29",
+    "relevance_reasons": [
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 0,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Existentialism",
+      "Order (exchange)",
+      "Epistemology",
+      "Psychology",
+      "Philosophy",
+      "Computer science",
+      "Mathematics",
+      "Meaning (existential)",
+      "Social psychology",
+      "Subject (documents)"
+    ],
+    "source_id": "https://openalex.org/W7240928703",
+    "title": "The Species-Level Choice: Economics, Technology, Existential Risk, and the Order of Life",
+    "title_key": "the species level choice economics technology existential risk and the order of life",
+    "updated": "2026-12-01",
+    "url": "https://doi.org/10.67291/gfrg8034",
+    "venue": "未记录"
+  },
+  {
     "abstract": "SHA-256 of the PDF of this edition: 3f2e25ef7f58dab817280dcc6c5090bf6d287f15be3068981760631ed31247da",
     "analysis": {},
     "authors": [
@@ -242,7 +500,7 @@
     "categories": [
       "Coverage, Oracles & Fuzzing Methodology"
     ],
-    "content_hash": "d3f8ef0096fc78455e620155db6a51333500bebc7a707fcdbcbbc1ba4b66e48c",
+    "content_hash": "bd2aaea4f2abc616038d3bc72e5c9b512407a68f84cb1e9a9225bcae99812971",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3847158.3847388",
     "evidence_level": "abstract",
@@ -250,7 +508,7 @@
     "first_seen": "2026-11-29",
     "id": "openalex-w7204765249",
     "included": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "matched_queries": [
       "OpenAlex: CPU fuzzing hardware verification",
       "OpenAlex: processor hardware sanitizer fuzzing"
@@ -265,7 +523,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 2,
+    "seen_count": 3,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -296,7 +554,7 @@
     "source_id": "https://openalex.org/W7204765249",
     "title": "CHISEL-ing Back Source Code with AI-enabled Iterative Recovery",
     "title_key": "chisel ing back source code with ai enabled iterative recovery",
-    "updated": "2026-11-28",
+    "updated": "2026-11-29",
     "url": "https://doi.org/10.1145/3847158.3847388",
     "venue": "未记录"
   },
@@ -352,7 +610,7 @@
       "Umang Mathur"
     ],
     "categories": [],
-    "content_hash": "b1078121cfe23f951f3c5c8c2d6f4f8fc8a62e7af495e73e7880d887a61bb8a9",
+    "content_hash": "0e6dddfa63ea355c9778709ab06c29fe7bf675efdeb0d06c3c55567a02e347a2",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3828523.3857050",
     "evidence_level": "abstract",
@@ -360,7 +618,7 @@
     "first_seen": "2026-11-22",
     "id": "openalex-w4417142959",
     "included": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "matched_queries": [
       "OpenAlex: CPU fuzzing hardware verification",
       "OpenAlex: multicore processor fuzzing shared memory",
@@ -376,7 +634,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 4,
+    "seen_count": 5,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -409,7 +667,7 @@
     "source_id": "https://openalex.org/W4417142959",
     "title": "Instrumentation Optimization for Practical Dynamic Race Detection",
     "title_key": "instrumentation optimization for practical dynamic race detection",
-    "updated": "2026-11-24",
+    "updated": "2026-11-30",
     "url": "https://doi.org/10.1145/3828523.3857050",
     "venue": "未记录"
   },
@@ -2153,14 +2411,14 @@
     "venue": "未记录"
   },
   {
-    "abstract": "Automated program repair (APR) research has been constrained to design time. Current techniques localize and fix bugs in Register- Transfer Level (RTL) or High Level Synthesis (HLS) designs before a chip reaches production. Once a hardware vulnerability surfaces post-silicon, the patch content must be manually generated. Exist- ing automation methods address patch deployment but not patch synthesis. Based on established pre-silicon APR methods, we study the feasibility of extending to this firmware layer a dictionary- guided, localize-synthesize-validate APR methodology originally developed for RTL repair. An automated commit-clustering miner surfaces recurring fix templates across the EDK II (UEFI) firmware repository’s full commit history without depending on previously known Common Vulnerabilities and Exposures (CVE) identifiers, recovering all three known CVE-fix campaigns and surfacing two additional candidate bug families. Grounding our detectors in real fix evidence, we build four independent localizers: missing specu- lation barriers in C (CVE-2017-5753, Spectre v1), missing bounds checks before array writes in C (decompression library CVE), miss- ing Return Stack Buffer (RSB)-stuffing macro calls in x86 assembly (CVE-2017-5715), and missing integer-overflow guards in Hand-Off Block (HOB) creation C code (surfaced by the miner itself). All four achieve 100% recall; precision ranges from 2.1–15.5% on the C families to 100% on the assembly and HOB families. We perform root-cause analysis for the C-family false positives mechanically, which attributes 77–90% to two intra-procedural causes, isolating the inter-procedural alias-analysis gap as a measured 15–20% rather than an estimate. A held-out test confirms Spectre v1 localization holds at 100% recall on unseen files; a fifth, independently built dictionary entry (CVE-2018-3630) shows the methodology extends to a new bug signature at low added cost; and a naive syntactic baseline recalls at most 14% where our targeted detector recalls 100%. We frame these results within a broader research agenda for a unified hardware-to-firmware correctness lifecycle",
+    "abstract": "Automated program repair (APR) research has been constrained to design time. Current techniques localize and fix bugs in Register- Transfer Level (RTL) or High Level Synthesis (HLS) designs before a chip reaches production. Once a hardware vulnerability surfaces post-silicon, the patch content must be manually generated. Existing automation methods address patch deployment but not patch synthesis. Based on established pre-silicon APR methods, we study the feasibility of extending to this firmware layer a dictionary- guided, localize-synthesize-validate APR methodology originally developed for RTL repair. An automated commit-clustering miner surfaces recurring fix templates across the EDK II (UEFI) firmware repository’s full commit history without depending on previously known Common Vulnerabilities and Exposures (CVE) identifiers, recovering all three known CVE-fix campaigns and surfacing two additional candidate bug families. Grounding our detectors in real fix evidence, we build four independent localizers: missing speculation barriers in C (CVE-2017-5753, Spectre v1), missing bounds checks before array writes in C (decompression library CVE), missing Return Stack Buffer (RSB)-stuffing macro calls in x86 assembly (CVE-2017-5715), and missing integer-overflow guards in Hand-Off Block (HOB) creation C code (surfaced by the miner itself). All four achieve 100% recall; precision ranges from 2.1–15.5% on the C families to 100% on the assembly and HOB families. We perform root-cause analysis for the C-family false positives mechanically, which attributes 77–90% to two intra-procedural causes, isolating the inter-procedural alias-analysis gap as a measured 15–20% rather than an estimate. A held-out test confirms Spectre v1 localization holds at 100% recall on unseen files; a fifth, independently built dictionary entry (CVE-2018-3630) shows the methodology extends to a new bug signature at low added cost; and a naive syntactic baseline recalls at most 14% where our targeted detector recalls 100%. We frame these results within a broader research agenda for a unified hardware-to-firmware correctness lifecycle",
     "analysis": {},
     "authors": [
       "Maisha Mastora",
       "Dean Sullivan"
     ],
     "categories": [],
-    "content_hash": "cc6cdbc7de7863969108bead4492b49cd3a803959403d6f8809d5bb5d9485248",
+    "content_hash": "208a930a66221a132cc75975ea93ee6f092d95999663554f57d844b233c6f950",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3842651.3843185",
     "evidence_level": "abstract",
@@ -2168,7 +2426,7 @@
     "first_seen": "2026-10-08",
     "id": "openalex-w7207660843",
     "included": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "matched_queries": [
       "OpenAlex: processor fuzzing coverage guided RTL"
     ],
@@ -2183,7 +2441,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 6,
+    "seen_count": 7,
     "source": "OpenAlex",
     "source_categories": [
       "Firmware",
@@ -2221,7 +2479,7 @@
     "source_id": "https://openalex.org/W7207660843",
     "title": "From Silicon to Boot Code: Extending Automated Program Repair to Firmware-Layer Security Workarounds",
     "title_key": "from silicon to boot code extending automated program repair to firmware layer security workarounds",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "url": "https://doi.org/10.1145/3842651.3843185",
     "venue": "未记录"
   },
@@ -5601,7 +5859,7 @@
       "Zhe Jiang"
     ],
     "categories": [],
-    "content_hash": "7fb9fd96ebac98358553039a058ec4a782f857886fc4df5f048d9d4f61252a30",
+    "content_hash": "8dbaf6c3e0f9a81d5c1494895031c088c8aded5fc944be4c13aa25f05601a5f2",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3770743.3804273",
     "evidence_level": "abstract",
@@ -5609,7 +5867,7 @@
     "first_seen": "2026-11-08",
     "id": "openalex-w7172559937",
     "included": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "matched_queries": [
       "OpenAlex: RISC-V RTL fuzzing differential testing",
       "OpenAlex: transient execution RTL fuzzing"
@@ -5624,7 +5882,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 5,
+    "seen_count": 6,
     "source": "OpenAlex",
     "source_categories": [
       "Debugging",
@@ -5650,7 +5908,7 @@
     "source_id": "https://openalex.org/W7172559937",
     "title": "Prelude: Priming-Guided State Reconstruction for Efficient FPGA Processor Debugging",
     "title_key": "prelude priming guided state reconstruction for efficient fpga processor debugging",
-    "updated": "2026-11-23",
+    "updated": "2026-11-30",
     "url": "https://doi.org/10.1145/3770743.3804273",
     "venue": "ACM/IEEE Design Automation Conference (DAC)"
   },
@@ -5744,7 +6002,7 @@
     "categories": [
       "Microarchitectural Security Testing"
     ],
-    "content_hash": "5c575beca31a7ff7555df883e95059a85d19aa9e551799ec59e1ccf97c31a3c6",
+    "content_hash": "606fe4d3870af8aa3cf657c0df87de4b8b36b855f095ac8d1d8adea3ab5b164f",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3770743.3804180",
     "evidence_level": "abstract",
@@ -5752,7 +6010,7 @@
     "first_seen": "2026-11-15",
     "id": "openalex-w7225409023",
     "included": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "matched_queries": [
       "OpenAlex: microarchitectural timing vulnerability fuzzing",
       "OpenAlex: multicore processor fuzzing shared memory"
@@ -5768,7 +6026,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 4,
+    "seen_count": 5,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -5792,7 +6050,7 @@
     "source_id": "https://openalex.org/W7225409023",
     "title": "PMU-Faker: The Apparently Harmless Performance Monitoring Unit Events are Actually Harmful",
     "title_key": "pmu faker the apparently harmless performance monitoring unit events are actually harmful",
-    "updated": "2026-11-24",
+    "updated": "2026-12-01",
     "url": "https://doi.org/10.1145/3770743.3804180",
     "venue": "ACM/IEEE Design Automation Conference (DAC)"
   },
@@ -7635,7 +7893,7 @@
     "venue": "IEEE Symposium on Security and Privacy"
   },
   {
-    "abstract": "Memory safety bugs, such as buffer overflows and use-after-frees, are the leading causes of software safety issues in production. Software-based approaches, e.g., Address Sanitizer (ASAN), can detect such bugs with high precision, but with prohibitively high overhead. ARM's Memory Tagging Extension (MTE) offers a promising alternative to detect these bugs in hardware with a much lower overhead. In this paper, we perform a thorough investigation of the first production implementation of ARM MTE (Google Pixel 8) and observe that MTE can only achieve coarse precision in bug detection compared with software-based approaches such as ASAN, mainly due to its 16-byte tag granularity. To address this issue, we present nanotag11.We open-source our work at https://github.com/ice-rlab/NanoTag, a system to probabilistically detect buffer overflows at byte granularity in unmodified MTE-enabled binaries with minimal changes to memory allocators, introducing an explicit detectionperformance tradeoff for in-house testing. NanoTag detects buffer overflows at byte granularity by setting up a tripwire for tag granules that may require intra-granule overflow detection. The memory access to the tripwire causes additional overflow detection in the software while using MTE's hardware to detect bugs for the rest of the accesses. We implement nanotag based on the Scudo Hardened Allocator, the default memory allocator on Android since Android 11. Our evaluation results across popular benchmarks and real-world case studies show that NanoTag detects nearly as many memory safety bugs as ASAN while incurring similar run-time overhead to Scudo Hardened Allocator in MTE SYNC mode.",
+    "abstract": "Memory safety bugs, such as buffer overflows and use-after-frees, are the leading causes of software safety issues in production. Software-based approaches, e.g., Address Sanitizer (ASAN), can detect such bugs with high precision, but with prohibitively high overhead. ARM's Memory Tagging Extension (MTE) offers a promising alternative to detect these bugs in hardware with a much lower overhead. In this paper, we perform a thorough investigation of the first production implementation of ARM MTE (Google Pixel 8) and observe that MTE can only achieve coarse precision in bug detection compared with software-based approaches such as ASAN, mainly due to its 16-byte tag granularity. To address this issue, we present nanotag11. We open-source our work at https://github.com/ice-rlab/NanoTag, a system to probabilistically detect buffer overflows at byte granularity in unmodified MTE-enabled binaries with minimal changes to memory allocators, introducing an explicit detectionperformance tradeoff for in-house testing. NanoTag detects buffer overflows at byte granularity by setting up a tripwire for tag granules that may require intra-granule overflow detection. The memory access to the tripwire causes additional overflow detection in the software while using MTE's hardware to detect bugs for the rest of the accesses. We implement nanotag based on the Scudo Hardened Allocator, the default memory allocator on Android since Android 11. Our evaluation results across popular benchmarks and real-world case studies show that NanoTag detects nearly as many memory safety bugs as ASAN while incurring similar run-time overhead to Scudo Hardened Allocator in MTE SYNC mode.",
     "analysis": {},
     "authors": [
       "Mingkai Li",
@@ -7645,7 +7903,7 @@
       "Tanvir Ahmed Khan"
     ],
     "categories": [],
-    "content_hash": "ca20a6f6f4ec30d6d5b251b954f51c19341ff477ec144be2129fb1a8be75dc5a",
+    "content_hash": "87504cf5f9b8805d27bdd86091fbc1e649021ea0fb91224b0c38a768d6fd572a",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1109/sp63933.2026.00231",
     "evidence_level": "abstract",
@@ -7653,7 +7911,7 @@
     "first_seen": "2026-11-08",
     "id": "openalex-w7166891569",
     "included": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "matched_queries": [
       "OpenAlex: multicore processor fuzzing shared memory"
     ],
@@ -7667,7 +7925,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 4,
+    "seen_count": 5,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -7684,7 +7942,7 @@
     "source_id": "https://openalex.org/W7166891569",
     "title": "NanoTag: Systems Support for Efficient Byte-Granular Overflow Detection on ARM MTE",
     "title_key": "nanotag systems support for efficient byte granular overflow detection on arm mte",
-    "updated": "2026-11-24",
+    "updated": "2026-12-01",
     "url": "https://doi.org/10.1109/sp63933.2026.00231",
     "venue": "IEEE Symposium on Security and Privacy (S&P)"
   },
