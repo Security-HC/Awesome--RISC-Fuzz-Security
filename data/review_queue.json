@@ -1,5 +1,54 @@
 [
   {
+    "abstract": "Functional coverage closure in register-transfer-level (RTL) verification is often bottlenecked by a long tail of hard-to-hit cross-coverage targets. Reaching these targets requires coupled configuration states, sequential prerequisites, and cycle-accurate events to line up at one sampling event. Simulation and fuzzing rarely align such tightly constrained combinations, whereas bounded model checking (BMC) suffers from state-space explosion at deep sequential bounds. We present Gradus, a semi-formal large language model (LLM) agent framework that closes hard-to-hit functional coverage targets via contract-guided waypoints. From statically sliced RTL context, Gradus formulates lightweight agentic contracts to detect and resolve waypoint orderings that conflict with RTL guards, realizing segments via simulation while solving tight transitions with localized BMC. By extracting verified transitions into a persistent Kernel Memory with counterexample-guided refinement, Gradus reuses valid stimulus fragments across coupled targets and amortizes verification effort. Gradus closes an average of 94.4% of RISC-V processor targets and 92.1% of IP targets while reducing token usage and runtime by up to 48.5% and 40.9% relative to state-of-the-art agentic baselines.",
+    "analysis": {},
+    "authors": [
+      "Nanbing Li",
+      "Yansong Xu",
+      "Yun Liang"
+    ],
+    "categories": [
+      "RISC-V Processor Fuzzing",
+      "RTL & SoC Hardware Fuzzing",
+      "Coverage, Oracles & Fuzzing Methodology",
+      "Formal & Directed Processor Verification"
+    ],
+    "content_hash": "52900bc0e838667d9d8345eef23d210b6bcae09f5731edcde0ac5fc2ec67814f",
+    "curation_status": "review",
+    "evidence_level": "abstract",
+    "exclusion_reason": "",
+    "first_seen": "2026-12-08",
+    "id": "arxiv-2612-03410v1",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "((all:\"RISC-V\" OR all:riscv) AND (all:fuzzing OR all:\"differential testing\" OR all:\"random testing\")) AND (cat:cs.CR OR cat:cs.AR OR cat:cs.DC OR cat:cs.SE OR cat:eess.SY)",
+      "((all:RTL OR all:Verilog OR all:SystemVerilog) AND (all:fuzzing OR all:\"directed testing\")) AND (cat:cs.CR OR cat:cs.AR OR cat:cs.DC OR cat:cs.SE OR cat:eess.SY)",
+      "((all:processor OR all:CPU) AND (all:fuzzing OR all:\"coverage-guided\") AND (all:RTL OR all:hardware)) AND (cat:cs.CR OR cat:cs.AR OR cat:cs.DC OR cat:cs.SE OR cat:eess.SY)"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.03410v1",
+    "primary_category": "RISC-V Processor Fuzzing",
+    "published": "2026-12-02",
+    "relevance_reasons": [
+      "hardware/processor object: risc-v, processor, rtl",
+      "verification/fuzzing method: fuzz, verification, model checking"
+    ],
+    "relevance_score": 4,
+    "relevance_tier": "C",
+    "scope": "review",
+    "seen_count": 3,
+    "source": "arXiv",
+    "source_categories": [
+      "cs.AR"
+    ],
+    "source_id": "2612.03410v1",
+    "title": "Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints",
+    "title_key": "gradus reaching hard to hit functional coverage targets via contract guided waypoints",
+    "updated": "2026-12-02",
+    "url": "http://arxiv.org/abs/2612.03410v1",
+    "venue": "arXiv"
+  },
+  {
     "abstract": "SystemC models of register-transfer level (RTL) designs are used for virtual platforms, firmware bring-up and simulation without a commercial license, and more of them now come from translators and language models. A wrong model usually compiles, and it usually agrees with the RTL. SystemVerilog evaluates an 8-bit sum in 8 bits while C++ evaluates it in 64, so a translation that forgets one truncation keeps a carry the RTL drops, and only inputs near the top of the range show it. I built svcc, an open-source SystemVerilog-to-SystemC converter, and my first check of its output read the generated C++ with SystemVerilog's rules. That check passed two wrong models. The check that replaced it gives the generated header the meaning C++17 and SystemC give it and turns undefined behavior into proof obligations. It prints what it read as SystemVerilog with every width change explicit, then proves that equivalent to a netlist of the source by induction over registers matched by name. On 50 author-written designs it proves 45 and reports 5 as outside its model. In a mutation experiment it accepted none of the 17 mutants that compiled SystemC showed to be wrong. Of 2,184 modules from 16 open-source code bases, 1,185 conversions match Verilator in random co-simulation and the check proves 600 of them. The same runs found defects in the front end, in svcc and in Verilator.",
     "analysis": {},
     "authors": [
@@ -147,7 +196,7 @@
     "categories": [
       "Multi-Hart, Memory Consistency & Cache Coherence"
     ],
-    "content_hash": "e160344e59451bb1e79434eb7ab1b99f74e52cde48ac036391a8b1177005d2f6",
+    "content_hash": "5477a8476c9b6712fb77cfc0f6ce141b954dbbcc487655cdb277540f4df99e77",
     "curation_status": "review",
     "doi": "https://doi.org/10.1145/3828523.3857079",
     "evidence_level": "abstract",
@@ -155,7 +204,7 @@
     "first_seen": "2026-11-22",
     "id": "openalex-w7230136790",
     "included": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-08",
     "matched_queries": [
       "OpenAlex: CPU fuzzing hardware verification",
       "OpenAlex: RISC-V processor fuzzing",
@@ -173,7 +222,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 6,
+    "seen_count": 7,
     "source": "OpenAlex",
     "source_categories": [
       "Static analysis",
@@ -190,7 +239,7 @@
     "source_id": "https://openalex.org/W7230136790",
     "title": "MBCheck: Practical Static Analysis Framework for Detecting Memory Ordering Violations under WMM",
     "title_key": "mbcheck practical static analysis framework for detecting memory ordering violations under wmm",
-    "updated": "2026-11-22",
+    "updated": "2026-12-07",
     "url": "https://doi.org/10.1145/3828523.3857079",
     "venue": "未记录"
   },
@@ -1376,7 +1425,7 @@
     "categories": [
       "Coverage, Oracles & Fuzzing Methodology"
     ],
-    "content_hash": "9144040873c394ef46f99f7a4f9e6de5fa63fe266a6c1d0dd3395644c4ca6479",
+    "content_hash": "0ba5d24645bf77eb04a070bd604c61016ae559fdaf0d11996844351c76a66f96",
     "curation_status": "review",
     "doi": "https://doi.org/10.1145/3721133",
     "evidence_level": "abstract",
@@ -1384,7 +1433,7 @@
     "first_seen": "2026-11-22",
     "id": "openalex-w4408070679",
     "included": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-08",
     "matched_queries": [
       "OpenAlex: multi-hart RISC-V fuzzing"
     ],
@@ -1398,7 +1447,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 2,
+    "seen_count": 3,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -1411,7 +1460,7 @@
     "source_id": "https://openalex.org/W4408070679",
     "title": "DeepVerifier: Learning to Update Test Sequences for Coverage-Guided Verification",
     "title_key": "deepverifier learning to update test sequences for coverage guided verification",
-    "updated": "2026-11-25",
+    "updated": "2026-12-03",
     "url": "https://doi.org/10.1145/3721133",
     "venue": "ACM Transactions on Design Automation of Electronic Systems"
   },
@@ -1456,6 +1505,50 @@
     "title_key": "challenges and design considerations for finding cuda bugs through gpu native fuzzing",
     "updated": "2026-03-05",
     "url": "http://arxiv.org/abs/2603.05725v1",
+    "venue": "arXiv"
+  },
+  {
+    "abstract": "When a quantum program gives an unexpected result on real hardware, the developer must first decide whether the program is wrong or the device is noisy. The two call for different actions, debugging or error mitigation, and mitigation applied to a faulty circuit returns a confident wrong answer. We present an automated attribution step for this decision, intended to run on the test circuits of a quantum continuous-integration pipeline, whose ideal outputs can be simulated. It extracts seven features from the measured output distribution and its classically simulated ideal, classifies them with an Adaptive Neuro-Fuzzy Inference System (ANFIS), and applies a hard rule, the Bhattacharyya veto, that labels a run as buggy when its output is farther from the ideal than the device's measured noise allows. We evaluate it on two IBM Heron r2 processors. On 105 circuits from 17 algorithm families on ibm_fez, it attributes 89.5% correctly with no abstentions. On a held-out suite of 30 deeper circuits on ibm_kingston, scored once with every threshold frozen, it attributes 93.3% correctly and abstains on one more. On four real bugs from the Bugs4Q benchmark, run with their fixes on the same device, it attributes all eight circuits correctly. The study also shows what this kind of check cannot do. Faults that change only relative phases, or that act trivially on the tested input, are invisible in computational-basis counts, and 40% of mutation-style bug injections left the ideal output effectively unchanged. Small rotation errors are scored below the device's noise floor. The quality of synthetic training data decides whether the model transfers to hardware, and we identify three properties it must have. A decision tree trained on the same features is about as accurate as ANFIS; what ANFIS adds is graded confidence and rules a developer can read.",
+    "analysis": {},
+    "authors": [
+      "Marwa R. Donkol",
+      "Naima Kaabouch"
+    ],
+    "categories": [
+      "Benchmarks, Bug Injection & Artifacts"
+    ],
+    "content_hash": "345ea3c89f666996098e9e77c405573247a583de0cb06f73c17327022e85b3ff",
+    "curation_status": "review",
+    "evidence_level": "abstract",
+    "exclusion_reason": "",
+    "first_seen": "2026-12-08",
+    "id": "arxiv-2602-21253v5",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "((all:\"bug injection\" OR all:mutant OR all:\"mutation testing\") AND (all:processor OR all:RTL OR all:hardware)) AND (cat:cs.CR OR cat:cs.AR OR cat:cs.DC OR cat:cs.SE OR cat:eess.SY)"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2602.21253v5",
+    "primary_category": "Benchmarks, Bug Injection & Artifacts",
+    "published": "2026-02-22",
+    "relevance_reasons": [
+      "hardware/processor object: processor",
+      "verification/fuzzing method: fuzz, bug injection"
+    ],
+    "relevance_score": 4,
+    "relevance_tier": "C",
+    "scope": "review",
+    "seen_count": 1,
+    "source": "arXiv",
+    "source_categories": [
+      "quant-ph",
+      "cs.SE"
+    ],
+    "source_id": "2602.21253v5",
+    "title": "Bug or Noise? Automated Attribution of Quantum Program Failures on Real Hardware",
+    "title_key": "bug or noise automated attribution of quantum program failures on real hardware",
+    "updated": "2026-12-04",
+    "url": "http://arxiv.org/abs/2602.21253v5",
     "venue": "arXiv"
   },
   {
@@ -2215,7 +2308,7 @@
     "categories": [
       "Multi-Hart, Memory Consistency & Cache Coherence"
     ],
-    "content_hash": "4c88b96c43fc34cc7a93325076a1088885f8ddcdf766d1560b199882d2556edf",
+    "content_hash": "192654484c2f70a05164bfacaa15c3d16853db54d315ee0b3c13ae1103eb0a02",
     "curation_status": "review",
     "doi": "https://doi.org/10.1145/3579371.3589087",
     "evidence_level": "abstract",
@@ -2223,7 +2316,7 @@
     "first_seen": "2026-07-22",
     "id": "openalex-w4380881120",
     "included": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-08",
     "matched_queries": [
       "OpenAlex: RVWMO litmus testing verification"
     ],
@@ -2237,7 +2330,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 12,
+    "seen_count": 13,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -2272,7 +2365,7 @@
     "source_id": "https://openalex.org/W4380881120",
     "title": "Imprecise Store Exceptions",
     "title_key": "imprecise store exceptions",
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "url": "https://doi.org/10.1145/3579371.3589087",
     "venue": "Proceedings - International Symposium on Computer Architecture/Proceedings"
   },
@@ -2326,13 +2419,13 @@
     "authors": [
       "Marleson Graf",
       "Gabriel A. G. Andrade",
-      "L. D. dos Santos"
+      "L. V. D. dos Santos"
     ],
     "categories": [
       "Multi-Hart, Memory Consistency & Cache Coherence",
       "Formal & Directed Processor Verification"
     ],
-    "content_hash": "0d61b16dae4aef5dc323262e6bd01cd7cdf5527cb09813e1df10a900147c2f1d",
+    "content_hash": "35921b0b8654738d8f084439646b6a67c70e3a7d8c77bb5e3650b12c32df50f2",
     "curation_status": "review",
     "doi": "https://doi.org/10.1109/TCAD.2022.3178051",
     "evidence_level": "abstract",
@@ -2340,7 +2433,7 @@
     "first_seen": "2026-08-01",
     "id": "semantic-scholar-e9ec1cd8bddc71ea44ba1f9cd01f44b2e30322e4",
     "included": false,
-    "last_seen": "2026-10-01",
+    "last_seen": "2026-12-08",
     "matched_queries": [
       "Semantic Scholar: cache coherence directed test generation",
       "Semantic Scholar: cache coherence transition coverage verification"
@@ -2355,7 +2448,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 3,
+    "seen_count": 4,
     "source": "Semantic Scholar",
     "source_categories": [
       "Computer Science"
@@ -2601,13 +2694,13 @@
       "Gabriel A. G. Andrade",
       "Marleson Graf",
       "Nícolas Pfeifer",
-      "L. D. dos Santos"
+      "L. V. D. dos Santos"
     ],
     "categories": [
       "Multi-Hart, Memory Consistency & Cache Coherence",
       "Formal & Directed Processor Verification"
     ],
-    "content_hash": "e2cecb3492bd19441ab8ab032bf10146ac5e6a2cabbda0c0518b8627656e6e01",
+    "content_hash": "63fcd1e0670454ec0089ed78b5e9da0886f2ee9da851ca5806fdc61ea08d5f2b",
     "curation_status": "review",
     "doi": "https://doi.org/10.1109/TCAD.2020.2974343",
     "evidence_level": "abstract",
@@ -2615,7 +2708,7 @@
     "first_seen": "2026-08-29",
     "id": "semantic-scholar-ad9d7b1ee04a6b4579fd2919bba684bdef3455de",
     "included": false,
-    "last_seen": "2026-10-01",
+    "last_seen": "2026-12-08",
     "matched_queries": [
       "Semantic Scholar: cache coherence directed test generation"
     ],
@@ -2629,7 +2722,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 2,
+    "seen_count": 3,
     "source": "Semantic Scholar",
     "source_categories": [
       "Computer Science"
@@ -3014,13 +3107,13 @@
       "Gabriel A. G. Andrade",
       "Marleson Graf",
       "Nícolas Pfeifer",
-      "L. D. dos Santos"
+      "L. V. D. dos Santos"
     ],
     "categories": [
       "Multi-Hart, Memory Consistency & Cache Coherence",
       "Formal & Directed Processor Verification"
     ],
-    "content_hash": "3be78b8480e1183707d0bb065dff3543d49a203e98bcdbd383f22fbc06747bc3",
+    "content_hash": "33389f613551fc066af0eb6ca2b3a8e1ac690feace4af463799ba3e6c456e534",
     "curation_status": "review",
     "doi": "https://doi.org/10.1145/3240765.3240852",
     "evidence_level": "abstract",
@@ -3028,7 +3121,7 @@
     "first_seen": "2026-08-01",
     "id": "semantic-scholar-74cf07f179e0d63f9fc1f509218f02f64858d64d",
     "included": false,
-    "last_seen": "2026-10-01",
+    "last_seen": "2026-12-08",
     "matched_queries": [
       "Semantic Scholar: cache coherence directed test generation",
       "Semantic Scholar: cache coherence transition coverage verification"
@@ -3043,7 +3136,7 @@
     "relevance_score": 4,
     "relevance_tier": "C",
     "scope": "review",
-    "seen_count": 3,
+    "seen_count": 4,
     "source": "Semantic Scholar",
     "source_categories": [
       "Computer Science"

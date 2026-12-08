@@ -1,5 +1,247 @@
 [
   {
+    "abstract": "With the emergence of smaller runtimes, WebAssembly virtual machines (Wasm VMs) have become an option for embedded software deployed on microcontroller-based hardware. In this paper, we design SURE-VM, a secure continuous deployment (CD) framework for Wasm virtual machines hosted on an embedded Rust software platform (Ariel OS) applicable on heterogeneous microcontrollers. While prior work offered only communication channel security as guarantee for integrity and authenticity of the VM updates, SURE-VM adds on top object security and mechanisms mitigating rollback and mismatch attacks, following the SUIT standard architecture for IoT software update security. SURE-VM also adds a priviledge-based mechanism to enable varying VM access rights to different subsets of systems calls available on the device. We implemented SURE-VM and published the source code, based on which we carried out experiments on popular boards using different 32-bit microcontrollers (ARM Cortex-M, Xtensa, RISC-V). Our results show that compared to prior work, SURE-VM provides its additional security guarantees with 5% on-board RAM overhead and negligible network load overhead. All in all, SURE-VM thus provides an interesting framework advancing state of the art in this domain.",
+    "analysis": {},
+    "authors": [
+      "Antoine Lavandier",
+      "Max Daubmann",
+      "Jakob Hirschler",
+      "Bastien Buil",
+      "Koen Zandberg",
+      "Emmanuel Baccelli"
+    ],
+    "categories": [],
+    "content_hash": "677e2bc0240d3b902dc558f90d18411a62f438f5eb2f87fedcedc55b275bdbc5",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.1145/3861044.3862584",
+    "evidence_level": "abstract",
+    "exclusion_reason": "hardware/processor object: risc-v; security relevance: security; missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7241605517",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: CPU fuzzing hardware verification",
+      "OpenAlex: RISC-V processor fuzzing"
+    ],
+    "pdf_url": "https://doi.org/10.1145/3861044.3862584",
+    "primary_category": "",
+    "published": "2026-12-13",
+    "relevance_reasons": [
+      "hardware/processor object: risc-v",
+      "security relevance: security",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 2,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Embedded system",
+      "Computer science",
+      "Software deployment",
+      "Microcontroller",
+      "Rust (programming language)",
+      "Overhead (engineering)",
+      "Software",
+      "Operating system",
+      "Virtual machine",
+      "State (computer science)",
+      "Cryptography",
+      "Trusted Computing",
+      "Key (lock)",
+      "Host (biology)",
+      "Computer security",
+      "Embedded software",
+      "Software security assurance",
+      "Component-based software engineering",
+      "Architecture",
+      "Finite-state machine",
+      "Distributed computing",
+      "Computer network",
+      "Object (grammar)",
+      "Software architecture",
+      "Security policy",
+      "Application security",
+      "System software",
+      "Hypervisor",
+      "Software system",
+      "Fail-safe",
+      "Legacy system",
+      "Side channel attack",
+      "Channel (broadcasting)"
+    ],
+    "source_id": "https://openalex.org/W7241605517",
+    "title": "SURE-VM: Secure Over-the-Air Continuous Deployment of Tiny Wasm Virtual Machines Embedded in Rust on Microcontrollers",
+    "title_key": "sure vm secure over the air continuous deployment of tiny wasm virtual machines embedded in rust on microcontrollers",
+    "updated": "2026-12-07",
+    "url": "https://doi.org/10.1145/3861044.3862584",
+    "venue": "未记录"
+  },
+  {
+    "abstract": "We build an instrument for an operation LLMs are rarely asked to perform: hold a text’s syntac-tic form fixed while driving its content away—the exact reverse of paraphrase and translation. Why would one want it? A program that holds a form while emptying it renders a reader’sreading visible, testable, and teachable. Our instrument leverages a category-theory-deriveddefinition of homeosyntaxism as a graph of degrees, each the image of a forgetful functor,under a threefold criterion—form held, sense diverged, coherence preserved. We apply it toRaymond Queneau’s Notations and show it works at the clause-architecture level: models holdthe form while inventing fresh content and staying coherent. We stress-test the instrument onthe notoriously complex incipit of Alessandro Manzoni’s I promessi sposi (in Italian and intranslation).",
+    "analysis": {},
+    "authors": [
+      "Manuela Marchesini",
+      "stefano Franchi"
+    ],
+    "categories": [],
+    "content_hash": "a921b782075932d03d30d011bc196c8e333c93c6b8d3474b3611908857ed29f0",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.63744/dczfywq5nkct",
+    "evidence_level": "abstract",
+    "exclusion_reason": "missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7239828473",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: cache coherence directed test generation"
+    ],
+    "pdf_url": "https://works.hcommons.org/api/records/fkp22-mqh13/files/Marchesini-Franchi-Keeping-It-in-Shape-CHR2027-accepted-manuscript.pdf/content",
+    "primary_category": "",
+    "published": "2026-12-06",
+    "relevance_reasons": [
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 0,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Paraphrase",
+      "Computer science",
+      "Coherence (philosophical gambling strategy)",
+      "Artificial intelligence",
+      "Notation",
+      "Natural language processing",
+      "Graph",
+      "Content (measure theory)",
+      "Legibility",
+      "Linguistics",
+      "Semantics (computer science)",
+      "Search engine indexing",
+      "Visualization",
+      "Universality (dynamical systems)",
+      "Mathematics"
+    ],
+    "source_id": "https://openalex.org/W7239828473",
+    "title": "Keeping It in Shape: Semantic Transpositions of a Form-Bound Text",
+    "title_key": "keeping it in shape semantic transpositions of a form bound text",
+    "updated": "2026-12-07",
+    "url": "https://doi.org/10.63744/dczfywq5nkct",
+    "venue": "未记录"
+  },
+  {
+    "abstract": "Quantum networks can connect users without direct links by distributing entanglement through intermediate nodes. These nodes, however, may learn the intended destination when a connection is requested. Here we introduce a quantum-private-query protocol that establishes Bell pairs with a chosen client through an untrusted router or repeater while making attempts to learn the destination detectable. The protocol uses two plain queries and one superposed query in a secret order, testing one plain reply and retaining the other as output. We show that, for each destination, the probability of accepting Bell pairs that fail an ideal-state test is at most three times the rejection probability. For a uniformly chosen destination, we also bound the acceptance-weighted trace distance between the accepted destination--node state and a destination-independent product state by $O(\\varepsilon^{1/4})$, where $\\varepsilon$ is the overall rejection probability. Both guarantees hold against arbitrary coherent attacks across the three calls with trusted endpoints and destination-private classical verification.",
+    "analysis": {},
+    "authors": [
+      "Salvatore F. E. Oliviero",
+      "Silvia Onofri",
+      "Vittorio Giovannetti"
+    ],
+    "categories": [],
+    "content_hash": "0db74e7545dd9254864d53767720af5eb887688407885b87c6b7047193846f67",
+    "curation_status": "excluded",
+    "evidence_level": "abstract",
+    "exclusion_reason": "verification/fuzzing method: verification; missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "arxiv-2612-05522v1",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "((all:\"cache coherence\" OR all:coherency) AND (all:verification OR all:\"test generation\" OR all:fuzzing)) AND (cat:cs.CR OR cat:cs.AR OR cat:cs.DC OR cat:cs.SE OR cat:eess.SY)"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05522v1",
+    "primary_category": "",
+    "published": "2026-12-03",
+    "relevance_reasons": [
+      "verification/fuzzing method: verification",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "arXiv",
+    "source_categories": [
+      "quant-ph",
+      "cs.CR"
+    ],
+    "source_id": "2612.05522v1",
+    "title": "Quantum Private Queries in Entanglement Routing Protocols",
+    "title_key": "quantum private queries in entanglement routing protocols",
+    "updated": "2026-12-03",
+    "url": "http://arxiv.org/abs/2612.05522v1",
+    "venue": "arXiv"
+  },
+  {
+    "abstract": "Agentic AI is an artificial intelligence approach using autonomous agents that pursue complex goals with minimal human oversight. When Agentic AI is used to command and coordinate UAV (Unmanned Aerial Vehicles) fleets, it assists the human operator by automatically prioritising mission objectives. This paper surveys Agentic AI UAV fleet planning and explains agent planning techniques and how goals are achieved, given the dynamic nature of the environment they operate in. The initial search resulted in 1547 papers, of which 70 were retained for data collection, with 17 papers focusing specifically on Agentic AI. Our analysis of the collected data shows that Agentic AI is used primarily to synthesise flight paths, and most of the papers focused on online planning with feedback loops to adapt UAVs according to environmental changes during the mission. In safety-critical UAV missions, the trustworthiness of Agentic AI mission plans depends on the fidelity of its world model, as inaccurate mission representation can cascade into unsafe, infeasible, or suboptimal planning. However, most of the papers did not provide a rigorous validation process to determine the satisfiability or correctness of the mission plans. This has the potential to limit their impact and use in safety-critical domains. Based on the findings from the systematic review, we propose a conceptual framework for validating Agentic UAV mission plans.",
+    "analysis": {},
+    "authors": [
+      "John Ogbonoko",
+      "Kenneth R. Johnson",
+      "Mahsa Mohaghegh"
+    ],
+    "categories": [
+      "RISC-V Processor Fuzzing"
+    ],
+    "content_hash": "51db7bf0e880c5079fd24f43d45294fcc5697b5f036e911f96a5f91a65fa37d8",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.3390/ai7120518",
+    "evidence_level": "abstract",
+    "exclusion_reason": "verification/fuzzing method: validation; missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7242478500",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: memory consistency checker processor trace"
+    ],
+    "pdf_url": "https://www.mdpi.com/2673-2688/7/12/518/pdf",
+    "primary_category": "RISC-V Processor Fuzzing",
+    "published": "2026-12-03",
+    "relevance_reasons": [
+      "verification/fuzzing method: validation",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Computer science",
+      "Process (computing)",
+      "Fidelity",
+      "Representation (politics)",
+      "Correctness",
+      "Artificial intelligence",
+      "Systems engineering",
+      "Operations research",
+      "Automated planning and scheduling",
+      "Action (physics)",
+      "Operator (biology)",
+      "Big data",
+      "Component (thermodynamics)",
+      "Robotics",
+      "Drone",
+      "Remotely operated underwater vehicle",
+      "Engineering",
+      "Agency (philosophy)",
+      "Underpinning",
+      "Management science"
+    ],
+    "source_id": "https://openalex.org/W7242478500",
+    "title": "Agentic AI-Based Mission Planning in Unmanned Aerial Vehicle Fleets: A Systematic Review",
+    "title_key": "agentic ai based mission planning in unmanned aerial vehicle fleets a systematic review",
+    "updated": "2026-12-05",
+    "url": "https://doi.org/10.3390/ai7120518",
+    "venue": "AI"
+  },
+  {
     "abstract": "Key Content Findings should be expressed as evidencebased contributory statements describing a condition, how it influ enced work and the risk that followed. Support each statement and retain unresolved alternatives. \"Human error\" or \"policy not followed\" may prompt inquiry, but neither explains why events unfolded as they did. A transfer omission illustrates the distinction as a hypothetical reflection, not a reported event: if a changed medicine is omitted from a transfer list, inquiry would examine workflow conditions, information gaps and interfaces, and consider what patients, families and receiving staff could add. Safety actions should address evidenced system issues and reduce reliance on memory where feasible. Consider redesign, simplification and appropriate engineering controls. Training and policy may be necessary, but are often insufficient alone. An action hierarchy can guide selection, while local testing remains essential. Action strength and completion both matter. In one observational analysis at a single US academic centre, 67 events generated 148 actions during 2020-2021; completion was tracked through 2023. The stated findings do not demonstrate outcome benefit. A hypothetical redesign might test explicit responsibility, acknowledgment and escalation with users to close a transfer loop. These are candidate design elements, not universally proven solutions. Codesign and test actions in real or simulated work, considering inequality, feasibility, acceptability, cost, effectiveness and sustainability. Check for delays, workload and access barriers, and adapt or abandon actions when needed. Assign each action an owner with authority and resources, a deadline and a review date. Leaders should remove barriers and document decisions to reject proposed actions. Evaluation should examine effects, not completion alone. Define eligibility, numerator and denominator, sampling period and collection method; assess use, effectiveness and unintended effects, since counts alone are insufficient. Share findings, uncertainty and action progress with those affected, invite feedback, examine similar events across services and reassess as work conditions evolve. Repeated investigation without improvement should be avoided. References",
     "analysis": {},
     "authors": [],
@@ -500,7 +742,7 @@
     "categories": [
       "Coverage, Oracles & Fuzzing Methodology"
     ],
-    "content_hash": "bd2aaea4f2abc616038d3bc72e5c9b512407a68f84cb1e9a9225bcae99812971",
+    "content_hash": "0bdfd1a294a7d9b478d90aab63e6b6eda94ffa232d3c0e12eb2f10613c5f5641",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3847158.3847388",
     "evidence_level": "abstract",
@@ -508,12 +750,12 @@
     "first_seen": "2026-11-29",
     "id": "openalex-w7204765249",
     "included": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-08",
     "matched_queries": [
       "OpenAlex: CPU fuzzing hardware verification",
       "OpenAlex: processor hardware sanitizer fuzzing"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2608.27981",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3847158.3847388?download=true",
     "primary_category": "Coverage, Oracles & Fuzzing Methodology",
     "published": "2026-11-15",
     "relevance_reasons": [
@@ -523,7 +765,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 3,
+    "seen_count": 4,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -554,8 +796,59 @@
     "source_id": "https://openalex.org/W7204765249",
     "title": "CHISEL-ing Back Source Code with AI-enabled Iterative Recovery",
     "title_key": "chisel ing back source code with ai enabled iterative recovery",
-    "updated": "2026-11-29",
+    "updated": "2026-12-07",
     "url": "https://doi.org/10.1145/3847158.3847388",
+    "venue": "未记录"
+  },
+  {
+    "abstract": "The first steps to analyzing a binary file, especially when using a binary analysis tool, are usually disassembly followed by lifting to an intermediate representation. This translation, from the bytes to a more expressive language, is a crucial part of the process, as it allows humans to reason about the program and tools to analyze it. As a result, any inaccuracy in the lifting can compromise the analysis as a whole. However, to test a binary lifter, one needs to understand the assembly language it lifts from. This can be challenging due to complex semantics, undefined behavior, and a lack of ground truth. Moreover, since each tool often comes with its own lifter and IR, an efficient tester needs to be easily reusable across tools. We introduce BiNit , a framework for testing x64 binary lifters. BiNit compares concrete values from instruction executions and their emulated lifted counterparts, making lifter bugs easier to detect and diagnose. We ran BiNit on 7 state-of-the-art tools and identified 35 semantic bugs, showing that semantic lifting errors remain common even in mature binary analysis frameworks.",
+    "analysis": {},
+    "authors": [
+      "Jack Royer",
+      "Frédéric Tronel",
+      "Yaëlle Vinçont"
+    ],
+    "categories": [],
+    "content_hash": "e7bc2ebd19e117dafe7ded3d5733a3c024177c970036304b8e0a21523d72f2d7",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.1145/3847158.3847383",
+    "evidence_level": "abstract",
+    "exclusion_reason": "missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7213928727",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: RISC-V processor fuzzing"
+    ],
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3847158.3847383",
+    "primary_category": "",
+    "published": "2026-11-15",
+    "relevance_reasons": [
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 0,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Computer science",
+      "Artificial intelligence",
+      "Natural language processing",
+      "Semantics (computer science)",
+      "Binary number",
+      "Set (abstract data type)",
+      "Binary data",
+      "Feature (linguistics)",
+      "Selection (genetic algorithm)",
+      "Computer vision"
+    ],
+    "source_id": "https://openalex.org/W7213928727",
+    "title": "BiNit: Nitpicking Semantic Bugs in x64 Binary Lifters",
+    "title_key": "binit nitpicking semantic bugs in x64 binary lifters",
+    "updated": "2026-12-07",
+    "url": "https://doi.org/10.1145/3847158.3847383",
     "venue": "未记录"
   },
   {
@@ -610,7 +903,7 @@
       "Umang Mathur"
     ],
     "categories": [],
-    "content_hash": "0e6dddfa63ea355c9778709ab06c29fe7bf675efdeb0d06c3c55567a02e347a2",
+    "content_hash": "b42456e70d19e015583ff302251e684d7b1ac0e8146a216b47f8bfcbaad969b0",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3828523.3857050",
     "evidence_level": "abstract",
@@ -618,7 +911,7 @@
     "first_seen": "2026-11-22",
     "id": "openalex-w4417142959",
     "included": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-08",
     "matched_queries": [
       "OpenAlex: CPU fuzzing hardware verification",
       "OpenAlex: multicore processor fuzzing shared memory",
@@ -634,7 +927,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 5,
+    "seen_count": 6,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -667,7 +960,7 @@
     "source_id": "https://openalex.org/W4417142959",
     "title": "Instrumentation Optimization for Practical Dynamic Race Detection",
     "title_key": "instrumentation optimization for practical dynamic race detection",
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "url": "https://doi.org/10.1145/3828523.3857050",
     "venue": "未记录"
   },
@@ -811,6 +1104,181 @@
     "updated": "2026-11-17",
     "url": "https://doi.org/10.1145/3828523.3857054",
     "venue": "未记录"
+  },
+  {
+    "abstract": "Compilers are critical infrastructure whose correctness affects every program they translate. Automated compiler testing has uncovered thousands of bugs in production compilers such as GCC and LLVM. However, existing compiler fuzzers primarily explore programs with conventional control-flow and data-flow structures because they generate inputs through ordinary language constructs. Consequently, an important testing dimension remains largely unexplored: the handling of legal but structurally unusual programs. This paper presents EBFuzz, a compiler fuzzer designed to systematically explore this neglected testing dimension. Our key insight is that GNU C extended inline assembly provides a rare mechanism for influencing the control-flow and data-flow information used by compiler analyses. Because the compiler cannot fully analyze the semantics of inline assembly, it must conservatively model the effects described by programmer-provided declarations. EBFuzz exploits this capability to systematically construct legal yet structurally unusual programs through control-flow edge injection and data-flow perturbation. The resulting programs remain valid and compilable, yet are difficult or impossible for existing compiler fuzzers to generate through conventional source-level mutations. We evaluate EBFuzz on GCC and LLVM against representative compiler testing approaches spanning random generation, coverage-guided mutation, and real-world code injection. EBFuzz discovers 80% more unique bugs than the strongest baseline and is the only approach that continues finding new bugs beyond the first fifteen hours of testing. It achieves 5.9 and 5.6 percentage points higher branch coverage on GCC and LLVM, respectively, with the largest gains occurring in compiler components responsible for processing control-flow and data-flow information. Overall, EBFuzz discovered 10 previously unknown compiler bugs, 9 of which have been confirmed or fixed by developers.",
+    "analysis": {},
+    "authors": [
+      "Jiangchang Wu",
+      "Yibiao Yang"
+    ],
+    "categories": [
+      "Coverage, Oracles & Fuzzing Methodology"
+    ],
+    "content_hash": "9856d580739ed6bbd7d403c9797b18c39281fa412e464fa4d45050971b6729a4",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.1145/3828523.3857139",
+    "evidence_level": "abstract",
+    "exclusion_reason": "verification/fuzzing method: fuzz, coverage-guided; missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7227516711",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: RISC-V processor fuzzing"
+    ],
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3828523.3857139",
+    "primary_category": "Coverage, Oracles & Fuzzing Methodology",
+    "published": "2026-11-14",
+    "relevance_reasons": [
+      "verification/fuzzing method: fuzz, coverage-guided",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Fuzz testing",
+      "Computer science",
+      "Programming language",
+      "Compiler",
+      "Key (lock)",
+      "Software engineering",
+      "Engineering drawing",
+      "Software",
+      "Engineering",
+      "Algorithm"
+    ],
+    "source_id": "https://openalex.org/W7227516711",
+    "title": "EBFuzz: Fuzzing Hidden Structural Assumptions in Compilers with Extended Inline Assembly",
+    "title_key": "ebfuzz fuzzing hidden structural assumptions in compilers with extended inline assembly",
+    "updated": "2026-12-07",
+    "url": "https://doi.org/10.1145/3828523.3857139",
+    "venue": "未记录"
+  },
+  {
+    "abstract": "System call interposition underpins essential systems tooling, from tracers and sandboxes to compatibility layers. While binary rewriting-based approaches offer state-of-the-art performance by transforming syscall instructions into indirect branches that target a zero-page trampoline, this design is fundamentally incompatible with modern, hardware-assisted protection. Specifically, Intel IBT—an increasingly deployed hardware-based forward-edge CFI mechanism—requires all indirect branches to target valid endbr64 landing pads, causing existing zero-page trampolines to fault. Consequently, the fastest interposition mechanisms are currently broken on modern, IBT-enabled platforms. We present IBTpoline : a lightweight, high-performance syscall interposition framework that is IBT-compliant by construction. Rather than relying on a zero-page mapping, IBTpoline rewrites both the syscall and its preceding number-loading instruction, seamlessly redirecting execution to a localized, IBT-compliant trampoline stub. This eliminates the security risks of mapping page zero while flexibly supporting pre-syscall, post-syscall, and replacement hooks. Furthermore, IBTpoline introduces a hardware-backed lockdown mode, uniquely combining seccomp-bpf with Intel CET shadow stacks to guarantee that installed hooks cannot be bypassed, even by an attacker with arbitrary read/write capabilities. Evaluated on IBT-enabled hardware, IBTpoline incurs just 1.49% overhead on a worst-case microbenchmark (compared to 10.69% for state-of-the-art approaches) and sub-1.5% overhead across SQLite, Redis, and Nginx.",
+    "analysis": {},
+    "authors": [
+      "Alexander J. Gaidis",
+      "Ioulios Patmanidis",
+      "Isabelle Shapiro",
+      "Georgios Portokalidis",
+      "Alexios Voulimeneas",
+      "Vasileios P. Kemerlis"
+    ],
+    "categories": [],
+    "content_hash": "004dc9f177d0c2b28de0df2f2a7541f516d2234351c116179a646a25659209d9",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.1145/3828523.3857066",
+    "evidence_level": "abstract",
+    "exclusion_reason": "security relevance: security; missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7230943268",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: microarchitectural path coverage processor fuzzing",
+      "OpenAlex: microarchitectural timing vulnerability fuzzing"
+    ],
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3828523.3857066",
+    "primary_category": "",
+    "published": "2026-11-14",
+    "relevance_reasons": [
+      "security relevance: security",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 1,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 2,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Computer science",
+      "Software",
+      "Troubleshooting",
+      "Computer security",
+      "Engineering",
+      "Black box",
+      "Key (lock)",
+      "Focus (optics)",
+      "Automation",
+      "Perspective (graphical)"
+    ],
+    "source_id": "https://openalex.org/W7230943268",
+    "title": "IBTpoline: Flexible, Robust, and Intel IBT-compliant System Call Hooking",
+    "title_key": "ibtpoline flexible robust and intel ibt compliant system call hooking",
+    "updated": "2026-12-07",
+    "url": "https://doi.org/10.1145/3828523.3857066",
+    "venue": "未记录"
+  },
+  {
+    "abstract": "We consider the problem of obtaining a neural network (NN) representation of a Boolean network (BN), where each Boolean network (BN) vertex is a k -input Boolean function (BF) (k≤ K). A neural network (NN) representation can be constructed by mapping each Boolean function (BF) to its multilinear polynomial (MP) representation and then to a two-layer sub-NN; composing sub-NNs completes the representation. In this article, we show that structural properties (number of neurons/connections, neuron in-degree) of such a NN representation can be efficiently optimized while maintaining functional equivalence with the original BN (lossless optimization). Our approach establishes a correspondence between multilinear polynomials (MPs) and their two-layer-NN representation, enabling sub-NN optimization by minimizing MPs under structural criteria. To accelerate optimization, we utilize criterion invariance under Negation-Permutation-Negation (NPN) transformations. This allows us to classify BFs into equivalence classes, optimize canonical representatives, and then derive optimal representations for remaining class members via Negation-Permutation-Negation (NPN) transformations. Since optimizing sub-NNs may affect the composed NN depth, we propose an algorithm for lossless optimization under depth constraints. Experimentally, across four control-oriented and cryptographic digital circuits, we achieve reductions of up to 59% in neurons and 69% in connections relative to non-optimized NNs. Under minimum-depth constraints, reductions of up to 23% in neurons and 50% in connections are obtained. We demonstrate minimization of mean and maximum in-degree, and that intermediate-depth solutions recover most of the size reduction. Our NPN-based acceleration reduces MP optimization time by up to 10.2× compared to a baseline caching solutions per BF. Overall, the proposed methods facilitate high-throughput BN simulation and neurosymbolic matrix-vector-multiplication architectures.",
+    "analysis": {},
+    "authors": [
+      "Joshua B. Russell",
+      "Ignacio Gavier",
+      "Edward A. Rietman",
+      "Hava T. Siegelmann"
+    ],
+    "categories": [],
+    "content_hash": "79dd37c02c28b5b509d4cefaf8b2de01e96631259b9e2cb2ba3945777ef296c0",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.1145/3830474",
+    "evidence_level": "abstract",
+    "exclusion_reason": "missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7168166758",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: RISC-V processor fuzzing"
+    ],
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3830474",
+    "primary_category": "",
+    "published": "2026-11-13",
+    "relevance_reasons": [
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 0,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Multilinear map",
+      "Computer science",
+      "Boolean function",
+      "Algorithm",
+      "Representation (politics)",
+      "Equivalence (formal languages)",
+      "Artificial neural network",
+      "Minification",
+      "Polynomial",
+      "Lossless compression",
+      "Time complexity",
+      "Optimization problem",
+      "Boolean network",
+      "Theoretical computer science",
+      "Vertex (graph theory)",
+      "Function (biology)",
+      "Cryptography",
+      "Discrete mathematics",
+      "True quantified Boolean formula",
+      "Canonical normal form",
+      "Parameterized complexity",
+      "Equivalence class (music)",
+      "Formal equivalence checking",
+      "Computational complexity theory"
+    ],
+    "source_id": "https://openalex.org/W7168166758",
+    "title": "Optimizing Multilinear Polynomial Representations of Boolean Functions for Neural Network Synthesis",
+    "title_key": "optimizing multilinear polynomial representations of boolean functions for neural network synthesis",
+    "updated": "2026-12-07",
+    "url": "https://doi.org/10.1145/3830474",
+    "venue": "ACM Transactions on Design Automation of Electronic Systems"
   },
   {
     "abstract": "SHA-256 of the PDF of this edition: ff67a02951a400801d48e0530075448a5302697cd897f31f05971d9e522c6b4e This edition replaces the edition registered on 17 November 2026, whose PDF has SHA-256 0c183984b8ece558381959bde86d49ea17bb15b38a712ed2941a035009f42a21.",
@@ -2418,7 +2886,7 @@
       "Dean Sullivan"
     ],
     "categories": [],
-    "content_hash": "208a930a66221a132cc75975ea93ee6f092d95999663554f57d844b233c6f950",
+    "content_hash": "7d444261e49482f244014d47c0da68000805d7048b31925e0776f2acd35cb1c4",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3842651.3843185",
     "evidence_level": "abstract",
@@ -2426,7 +2894,7 @@
     "first_seen": "2026-10-08",
     "id": "openalex-w7207660843",
     "included": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-08",
     "matched_queries": [
       "OpenAlex: processor fuzzing coverage guided RTL"
     ],
@@ -2441,7 +2909,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 7,
+    "seen_count": 8,
     "source": "OpenAlex",
     "source_categories": [
       "Firmware",
@@ -2479,7 +2947,7 @@
     "source_id": "https://openalex.org/W7207660843",
     "title": "From Silicon to Boot Code: Extending Automated Program Repair to Firmware-Layer Security Workarounds",
     "title_key": "from silicon to boot code extending automated program repair to firmware layer security workarounds",
-    "updated": "2026-12-01",
+    "updated": "2026-12-07",
     "url": "https://doi.org/10.1145/3842651.3843185",
     "venue": "未记录"
   },
@@ -4247,6 +4715,70 @@
     "venue": "未记录"
   },
   {
+    "abstract": "Critical Path Generation (CPG) is fundamental for many static timing analysis (STA) applications. As the circuit complexity continues to increase, CPG runtime has quickly become the bottleneck due to its time-consuming and iterative nature. Despite many CPG algorithms introduced by existing timers, nearly all of them are limited to a single CPU thread, leading to long runtime for large CPG queries. To mitigate this runtime challenge, we need a parallel CPG algorithm. However, designing a parallel CPG algorithm is very challenging because we need to strategically partition the path search space into multiple groups that can run in parallel while accommodating different slack priorities. To overcome this challenge, we propose C-PathGen, an exact and efficient CPU-parallel CPG algorithm. Building on our prior CPU-parallel CPG algorithm, PathGen, C-PathGen overcomes its inaccuracy by filtering out non-critical paths. Additionally, to eliminate contention caused by atomic operations on generated paths, we introduce a new exploration strategy that processes the paths directly in place. Compared to PathGen, C-PathGen is 6.8 × –10.3 × faster while producing exact results when dealing with large path queries on industrial circuit graphs.",
+    "analysis": {},
+    "authors": [
+      "Che Chang",
+      "Boyang Zhang",
+      "Cheng-Hsiang Chiu",
+      "Dian-Lun Lin",
+      "Yi-Hua Chung",
+      "Wan Luan Lee",
+      "Zizheng Guo",
+      "Yibo Lin",
+      "Tsung‐Wei Huang"
+    ],
+    "categories": [],
+    "content_hash": "cf9aaf790bba28a81b8b1a00d20df4c6629ccc8c0cd22aeb1931fbc6b4742079",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.1145/3844513",
+    "evidence_level": "abstract",
+    "exclusion_reason": "hardware/processor object: cpu; missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7204452646",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: multicore processor fuzzing shared memory"
+    ],
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3844513",
+    "primary_category": "",
+    "published": "2026-08-27",
+    "relevance_reasons": [
+      "hardware/processor object: cpu",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Computer science",
+      "Bottleneck",
+      "Critical path method",
+      "Path (computing)",
+      "Parallel computing",
+      "Thread (computing)",
+      "Algorithm",
+      "Partition (number theory)",
+      "Distributed computing",
+      "Scheme (mathematics)",
+      "Throughput",
+      "CpG site",
+      "Theoretical computer science",
+      "Iterative method",
+      "Computer engineering",
+      "Computational complexity theory"
+    ],
+    "source_id": "https://openalex.org/W7204452646",
+    "title": "C-PathGen: An Efficient CPU-Parallel Critical Path Generation Algorithm",
+    "title_key": "c pathgen an efficient cpu parallel critical path generation algorithm",
+    "updated": "2026-12-07",
+    "url": "https://doi.org/10.1145/3844513",
+    "venue": "ACM Transactions on Design Automation of Electronic Systems"
+  },
+  {
     "abstract": "Building a self-organising map at MEDLINE scale has been impractical: the best-matching-unit (BMU) search that dominates training is bound by the bandwidth needed to read the codebook every epoch. I show that this bottleneck is largely an artefact of codebook layout. Storing it feature-major with each feature's weights contiguous, W[v.M+i], recasts the search as a tiled sparse-dense product in which every loaded weight column is reused across a tile of samples. Varying only the layout, with implementation, precision and update rule held fixed, accelerates the BMU search by 4.5-8.5x, and because an exact-argmin BMU is invariant to codebook layout, this costs nothing: held-out quantisation error agrees with a cuSPARSE baseline to within 0.5% at every map size. The advantage is a crossover: cuSPARSE$.$SOM is faster at small maps, SparseBin$.$SOM is 1.5x faster at 128x128 and 2.6x at 256x256, and at 512x512 it is the only one that runs on 24 GB without re-engineering its memory path. Paired with a radius-independent box-blur update and a convergence-based stopping rule, it trains a converged map over 29.9 million MEDLINE articles in about 72 s at 64x64 on one 24 GB GPU, and fits 262,144 neurons (512x512) where every alternative I tested exceeds memory; on a 141 GB H200 it reaches 1,048,576 neurons (1024x1024), to my knowledge the largest self-organising map yet reported. Held-out error follows a smooth power law with no elbow across three decades of map size. At matched work, in the configuration benchmarked here, the design is ~82x faster than MedSOM and, at 128x128, 621x faster than the best multicore-CPU library. A post-submission addendum, tuning both implementations symmetrically, accelerates the search a further 5.6-10.1x, brings that 64x64 run to about 13 s, removes the crossover, raises those margins to ~385x and ~3,000x, and narrows two mechanism claims.",
     "analysis": {},
     "authors": [
@@ -4590,6 +5122,280 @@
     "updated": "2026-08-16",
     "url": "https://doi.org/10.4324/9781003248613",
     "venue": "未记录"
+  },
+  {
+    "abstract": "Speculative execution attacks have been extensively studied on mainstream x86 and ARM architectures. However, on RISC-V, research has mostly concentrated on open-source academic designs. Commercially available RISC-V silicon is widely perceived as too simple to be vulnerable, and as a result, no end-to-end attacks have been demonstrated on real hardware to date and essential software such as the Linux kernel remains unmitigated. In this paper, we challenge that assumption. We systematically assess all commercially available out-of-order RISC-V processors (SiFive P550 and T-Head Xuantie C910/C920), finding them vulnerable to a range of Spectre attacks, and demonstrate the first Spectre attack leaking arbitrary kernel memory on real RISC-V hardware. Concerningly, our analysis reveals that mitigations in compilers, operating systems, and applications remain largely absent, and that the RISC-V instruction set lacks a dedicated speculation barrier. As a stopgap solution, we empirically characterize which instructions can halt speculation on commercial processors. We additionally audit the Linux kernel for Spectre gadgets and contribute patches, several of which have been accepted upstream. Finally, we evaluate and benchmark software-based Spectre mitigations and derive recommendations for the evolving RISC-V ecosystem, laying the groundwork for securing real hardware as it enters security-critical deployments.",
+    "analysis": {},
+    "authors": [
+      "Lukas Gerlach",
+      "Márton Bognár",
+      "Daniel Weber",
+      "Michael Schwarz",
+      "Jo Van Bulck"
+    ],
+    "categories": [
+      "Microarchitectural Security Testing"
+    ],
+    "content_hash": "f4ad5147a6f37666f3445d923de9681dd1fd60399faab4888f33eaaa04f53cdf",
+    "curation_status": "excluded",
+    "doi": "",
+    "evidence_level": "abstract",
+    "exclusion_reason": "hardware/processor object: risc-v, processor; security relevance: security, speculative execution; missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7203563527",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: RISC-V RTL fuzzing differential testing",
+      "OpenAlex: microarchitectural timing vulnerability fuzzing",
+      "OpenAlex: transient execution RTL fuzzing"
+    ],
+    "pdf_url": "https://www.usenix.org/system/files/usenixsecurity26-gerlach.pdf",
+    "primary_category": "Microarchitectural Security Testing",
+    "published": "2026-08-12",
+    "relevance_reasons": [
+      "hardware/processor object: risc-v, processor",
+      "security relevance: security, speculative execution",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 3,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Computer science",
+      "Computer security",
+      "Business",
+      "Key (lock)",
+      "Engineering",
+      "Government (linguistics)",
+      "Internet privacy",
+      "Identification (biology)",
+      "Focus (optics)",
+      "Context (archaeology)"
+    ],
+    "source_id": "https://openalex.org/W7203563527",
+    "title": "Spectre on RISC-V Silicon: Attacks and Defenses on Commercial Out-of-Order Processors",
+    "title_key": "spectre on risc v silicon attacks and defenses on commercial out of order processors",
+    "updated": "2026-12-07",
+    "url": "https://openalex.org/W7203563527",
+    "venue": "USENIX Security Symposium"
+  },
+  {
+    "abstract": "File systems are widely-used and crucial but notoriously complex and a major source of vulnerabilities in operating systems. Recent works have proposed introducing in-kernel sandboxing techniques to isolate kernel components including file systems. However, a well-defined and secure boundary, where all interactions between untrusted and trusted kernel components should be validated against a strong threat model, is often ignored. This lack of secure boundary particularly applies to Linux file systems, which rely on a large and complex interface and interact with many kernel subsystems such as VFS and block devices. Defining such an interface is a challenging prerequisite of sandboxed kernel file systems. We address this challenge with kSFS, a framework for in-kernel sandboxed file systems. kSFS repurposes the FUSE protocol, which is a microkernel-like interface originally designed for user-space file systems in Linux, as a secure interface for untrusted sandboxed kernel file systems that has strong isolation guarantees. Furthermore, kSFS generalizes WebAssembly to kernel space as a generic sandboxing mechanism and achieves compatibility with existing user-space file system implementations with minimal porting effort. For instance, porting the NTFS and exFAT implementations from user space with kSFS required modifying fewer than 300 LoC. While achieving better security and reliability than Linux file system implementations, kSFS achieves significantly better performance than their user-space counterparts. For the real-world applications tar and RocksDB, the kSFS NTFS implementation achieves up to 29% and 60× better performance than the user-space baseline, respectively, and only 0% to 52% lower performance than the insecure Linux implementation.",
+    "analysis": {},
+    "authors": [
+      "Dinglan Peng",
+      "Pedro Fonseca"
+    ],
+    "categories": [],
+    "content_hash": "24f54e90c94d606fc7b69ebf1c91003bc2a616cfef1719e83dcbbec4ef745d6b",
+    "curation_status": "excluded",
+    "doi": "",
+    "evidence_level": "abstract",
+    "exclusion_reason": "security relevance: security; missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7242665645",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: multicore processor fuzzing shared memory"
+    ],
+    "pdf_url": "https://www.usenix.org/system/files/usenixsecurity26-peng-dinglan.pdf",
+    "primary_category": "",
+    "published": "2026-08-12",
+    "relevance_reasons": [
+      "security relevance: security",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 1,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Operating system",
+      "Computer science",
+      "File system",
+      "Porting",
+      "Linux kernel",
+      "sysfs",
+      "Device file",
+      "User space",
+      "Embedded system",
+      "Implementation",
+      "System call",
+      "Kernel (algebra)",
+      "Computer file",
+      "Interface (matter)",
+      "File Control Block",
+      "Unix file types",
+      "Block (permutation group theory)",
+      "Rootkit",
+      "Booting",
+      "Virtual file system",
+      "Configfs",
+      "Isolation (microbiology)",
+      "Stub file",
+      "POSIX",
+      "Backward compatibility",
+      "SSH File Transfer Protocol",
+      "Buffer overflow",
+      "Address space"
+    ],
+    "source_id": "https://openalex.org/W7242665645",
+    "title": "kSFS: Repurposing a Microkernel-like Interface for Fast and Secure In-Kernel Linux File Systems",
+    "title_key": "ksfs repurposing a microkernel like interface for fast and secure in kernel linux file systems",
+    "updated": "2026-12-06",
+    "url": "https://openalex.org/W7242665645",
+    "venue": "USENIX Security Symposium"
+  },
+  {
+    "abstract": "Recent research has revealed architectural vulnerabilities in widely deployed CPUs that break confidentiality and integrity. While x86-64, Arm, and RISC-V CPUs have received significant scrutiny, Loongson processors, which are built on the LoongArch ISA and are widely used in Chinese infrastructure, have not. This lack of analysis leaves a critical blind spot in global security, especially as China phases out foreign CPUs. In this paper, we discover and analyze LoongLeak, a novel architectural vulnerability affecting multiple Loongson CPUs. LoongLeak exploits how 4-byte floating-point loads return stale bits from the L1 data cache, enabling unprivileged attackers to leak confidential data across security domains, such as the kernel or hypervisor. We demonstrate that this leakage is architectural and requires no timing or side channels, giving attackers fine-grained control over cache sets and offsets. Our case studies include recovering full-disk AES keys from the kernel, partial root password hashes from user-space, and bypassing traditional software defenses such as ASLR and stack canaries, all within seconds. LoongLeak can be exploited from unprivileged user space, containers, or virtual machines. We explore software-based mitigations, including floating-point emulation, which incurs an overhead of 10× to 21× for floating-point heavy applications, and flushing the L1 data cache on kernel to userspace transitions in conjunction with turning off SMT threads. While these mitigations can effectively mitigate LoongLeak in software, a long-term solution requires hardware fixes.",
+    "analysis": {},
+    "authors": [
+      "Lorenz Hetterich",
+      "Tristan Hornetz",
+      "Fabian Thomas",
+      "Michael H. Schwarz"
+    ],
+    "categories": [],
+    "content_hash": "481ed4ec5b3cf0735db49023127bfe5d94ee01a88159acf38539890b1b40ce6c",
+    "curation_status": "excluded",
+    "doi": "",
+    "evidence_level": "abstract",
+    "exclusion_reason": "hardware/processor object: risc-v, processor, cpu; security relevance: security, vulnerability, side channel; missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7242695253",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: multicore processor fuzzing shared memory"
+    ],
+    "pdf_url": "https://www.usenix.org/system/files/usenixsecurity26-hetterich-lorenz-loongleak.pdf",
+    "primary_category": "",
+    "published": "2026-08-12",
+    "relevance_reasons": [
+      "hardware/processor object: risc-v, processor, cpu",
+      "security relevance: security, vulnerability, side channel",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Computer science",
+      "Operating system",
+      "Side channel attack",
+      "Exploit",
+      "Cache",
+      "Spec#",
+      "Linux kernel",
+      "Confidentiality",
+      "Embedded system",
+      "Computer security",
+      "Leakage (economics)",
+      "Vulnerability (computing)",
+      "Software",
+      "AES implementations",
+      "Kernel (algebra)",
+      "Rootkit",
+      "Hypervisor",
+      "Information leakage",
+      "System call",
+      "Virtual machine",
+      "Overhead (engineering)",
+      "Unix",
+      "Cloud computing",
+      "Cryptography",
+      "Hash function",
+      "CPU cache",
+      "Intrusion detection system",
+      "Password",
+      "Authentication (law)",
+      "Nexus (standard)",
+      "Attack surface",
+      "Login"
+    ],
+    "source_id": "https://openalex.org/W7242695253",
+    "title": "Loongleak: Architectural Cross-Privilege-Boundary Data Leakage on LoongArch CPUs",
+    "title_key": "loongleak architectural cross privilege boundary data leakage on loongarch cpus",
+    "updated": "2026-12-06",
+    "url": "https://openalex.org/W7242695253",
+    "venue": "USENIX Security Symposium"
+  },
+  {
+    "abstract": "Cloud-based FPGAs have become a billion-dollar industry, allowing users to deploy custom hardware designs with the scalability and flexibility of cloud infrastructure. Running user designs on hardware owned by the cloud service provider (CSP) introduces risks, including intentional hardware damage and Denial-of-Service (DoS) attacks against the host. To mitigate these risks, CSPs enforce security mechanisms that restrict user designs and prevent unauthorized behavior. We present a novel privilege escalation path on AMD FPGAs using (i) the Internal Configuration Access Port (ICAP) to circumvent provider defenses, (ii) incrementally escalate attacker capabilities to remote JTAG access, and (iii) investigate the resulting threat vectors. Any typical cloud customer can maliciously acquire such ICAP access to reconfigure parts of the FPGA fabric without restrictions – re-enabling traditional cloud FPGA attacks. Through the ICAP, a user can ultimately gain remote control of the hardware's low-level JTAG interface, which enables access to the device's eFuses. This access, in turn, allows attackers to irreversibly program encryption settings, thereby disabling future reconfiguration and locking the CSPs out of their own devices. An attacker could leverage such escalated privileges for a ransomware attack in which cloud providers must pay a ransom for decryption keys to regain control of their devices – effectively introducing the first ransomware for FPGAs. Following the investigation of this novel privilege escalation path, we demonstrate its feasibility on Amazon's EC2 F1 and F2 instances and explore the impact of enabled attack vectors. We thereby expose the neglected threat of unsecured low-level hardware components in cloud environments.",
+    "analysis": {},
+    "authors": [
+      "Simon Klix",
+      "Felix Hahn",
+      "Maik Ender",
+      "Nils Albartus",
+      "Christof Paar",
+      "Russell Tessier"
+    ],
+    "categories": [],
+    "content_hash": "abc731ed14ed4713b5a1e66b783091a56cbd2e9c30dd924f25a347d5f0d692a5",
+    "curation_status": "excluded",
+    "doi": "",
+    "evidence_level": "abstract",
+    "exclusion_reason": "security relevance: security; missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7242703689",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: transient execution RTL fuzzing"
+    ],
+    "pdf_url": "https://www.usenix.org/system/files/usenixsecurity26-klix.pdf",
+    "primary_category": "",
+    "published": "2026-08-12",
+    "relevance_reasons": [
+      "security relevance: security",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 1,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Cloud computing",
+      "Computer science",
+      "Computer security",
+      "Embedded system",
+      "Encryption",
+      "Field-programmable gate array",
+      "Scalability",
+      "Control reconfiguration",
+      "Upload",
+      "Access control",
+      "Flexibility (engineering)",
+      "Cryptography",
+      "Service provider",
+      "Authentication (law)",
+      "Computer network",
+      "Password",
+      "Operating system",
+      "Leverage (statistics)",
+      "Server",
+      "Privilege (computing)",
+      "Reboot",
+      "Confidentiality",
+      "Scheduling (production processes)",
+      "Hardware security module",
+      "Virtual machine"
+    ],
+    "source_id": "https://openalex.org/W7242703689",
+    "title": "Silicon Heist: (Ransom) Attacks for Cloud FPGAs via Privilege Escalation",
+    "title_key": "silicon heist ransom attacks for cloud fpgas via privilege escalation",
+    "updated": "2026-12-06",
+    "url": "https://openalex.org/W7242703689",
+    "venue": "USENIX Security Symposium"
   },
   {
     "abstract": "View-based development is an important technique to manage complexity and facilitate cooperation in the development of modern and complex systems of systems. This approach places high demands on view definition languages used in the development process. First, such a language needs to be approachable and extremely versatile so that developers from diverse backgrounds are able to use it and can define views for a diverse set of different tasks. Yet, the language also needs to have a precise and formal semantics so that it is possible to integrate the work performed on various views in a controlled manner to obtain a coherent overall system. In this paper, we continue previous work of equipping the NeoJoin view definition language with a formal semantics that is based on triple graph grammars (TGGs). This paves the way for obtaining automated and incremental synchronization procedures between models and views that come with high formal guarantees for their behavior. Simultaneously, our work serves as a further case study of the expressivity and usability of TGGs. We identify one gap, namely convenient support for the translation of overlapping queries from the view definition language, and tackle that gap by introducing a skip semantics for TGG rules, i.e., allowing to skip certain actions a rule prescribes, depending on the application context.",
@@ -5021,14 +5827,14 @@
     "abstract": "The coherent photogalvanic (PG) effect induces an effective $\\chi^{(2)}$ nonlinearity in natively $\\chi^{(3)}$ silicon nitride integrated photonics, unlocking pathways toward chip-scale precision spectroscopy and optical clockworks via second harmonic generation (SHG). While quasi-phase-matched PG-SHG using spatially varying internal electric fields offers tuning flexibility, it is often accompanied by pump-power- and detuning-dependent frequency offsets. Here, we investigate whether direct phase-matching---utilizing an intermodal scheme that generates a spatially uniform electric field---can support metrologically compatible SHG. By comparing the fundamental and doubled optical frequencies in a silicon nitride microresonator, we test the preservation of the (2:1) frequency ratio in directly phase-matched PG-SHG. We observe a frequency offset of $<1\\mathrm{~Hz}$, contrasting with previous limitations in quasi-phase-matched configurations. Furthermore, we measure a residual fractional frequency instability of $2\\times 10^{-15}$ at $1\\mathrm{~s}$, averaging down to the $10^{-16}$ level at $1000\\mathrm{~s}$, with multi-hour deviations remaining below $1\\mathrm{~Hz}$. These results establish directly phase-matched PG-SHG as a robust, metrologically compatible route to effective $\\chi^{(2)}$ functionality, combining sub-Hz frequency-ratio fidelity and high coherence on a mature integrated platform for optical clockworks, self-referencing, and precision spectroscopy.",
     "analysis": {},
     "authors": [
-      "Andrei K. Diakonov",
-      "Roy Zektzer",
+      "A. Diakonov",
+      "Roy T. Zektzer",
       "Xi-Yuan Lu",
       "Kartik A. Srinivasan",
-      "Liron Stern"
+      "L. Stern"
     ],
     "categories": [],
-    "content_hash": "f03be8d570f55d1f71fdcb32f4b8c04193a4833beec35240599104c2d2251218",
+    "content_hash": "6cd168881b9683e00a69464f87e2ef7e2c22166c512313c08dfa4b7b5e595e73",
     "curation_status": "excluded",
     "doi": "",
     "evidence_level": "abstract",
@@ -5036,7 +5842,7 @@
     "first_seen": "2026-08-29",
     "id": "semantic-scholar-21ec9dec78646fa9afca8af21d222c412c9eb85a",
     "included": false,
-    "last_seen": "2026-10-01",
+    "last_seen": "2026-12-08",
     "matched_queries": [
       "Semantic Scholar: cache coherence directed test generation"
     ],
@@ -5049,7 +5855,7 @@
     "relevance_score": 0,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 2,
+    "seen_count": 3,
     "source": "Semantic Scholar",
     "source_categories": [
       "Physics"
@@ -5172,6 +5978,70 @@
     "updated": "2026-08-05",
     "url": "https://doi.org/10.3390/computers15080501",
     "venue": "Computers"
+  },
+  {
+    "abstract": "AMD SEV-SNP provides confidential computing capabilities on AMD platforms. To secure confidential virtual machines, AMD relies on a trusted co-processor known as the Platform Security Processor (PSP). The PSP executes on an Arm core, which is connected to the x86 interconnect via dedicated hardware bridges. We show that a malicious hypervisor can configure one of these bridges to render the PSP cache-incoherent with respect to the x86 caches. We present a novel attack called STALEUS that demonstrates how to leverage this vulnerability to break SEV-SNP. We show the impact of STALEUS by achieving arbitrary read and write primitives within a fully attested CVM",
+    "analysis": {},
+    "authors": [
+      "Benedict Schlüter",
+      "Shweta Shinde"
+    ],
+    "categories": [],
+    "content_hash": "88e719dbdee68c6b68719e61b14910d724088168ca279384eb9d5e15fc07acae",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.3929/ethz-c-000810408",
+    "evidence_level": "abstract",
+    "exclusion_reason": "hardware/processor object: processor; security relevance: security, vulnerability; missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7242328124",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: TileLink Probe Acquire Grant verification"
+    ],
+    "pdf_url": "https://www.usenix.org/system/files/usenixsecurity26-schlueter-staleus.pdf",
+    "primary_category": "",
+    "published": "2026-08-01",
+    "relevance_reasons": [
+      "hardware/processor object: processor",
+      "security relevance: security, vulnerability",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Hypervisor",
+      "x86",
+      "Computer science",
+      "Confidentiality",
+      "Leverage (statistics)",
+      "Operating system",
+      "Virtual machine",
+      "Computer security",
+      "Vulnerability (computing)",
+      "Virtualization",
+      "Password",
+      "Embedded system",
+      "Memory protection",
+      "Malware",
+      "Side channel attack",
+      "Visualization",
+      "Scalability",
+      "Backdoor",
+      "Hardware security module",
+      "Physical address",
+      "Server",
+      "Locale (computer software)"
+    ],
+    "source_id": "https://openalex.org/W7242328124",
+    "title": "STALEUS: Breaking AMD SEV-SNP via Memory Incoherence",
+    "title_key": "staleus breaking amd sev snp via memory incoherence",
+    "updated": "2026-12-05",
+    "url": "https://doi.org/10.3929/ethz-c-000810408",
+    "venue": "USENIX Security Symposium"
   },
   {
     "abstract": "Data-driven approaches with formal guarantees have recently emerged as a powerful means for the verification and controller synthesis of complex dynamical systems. Interest in these methods is rapidly growing, as system models are often unavailable in practice, and challenges such as nonlinear behavior, uncertainty, and the curse of dimensionality typically render accurate modeling infeasible. These difficulties motivate leveraging limited data collected from the system while still providing formal guarantees on its overall behavior. The community has therefore proposed a few hundred articles on the development of data-driven frameworks that enable the formal verification and synthesis of dynamical systems without explicit models, addressing complex specifications beyond stability. Despite this rapid growth, existing results remain scattered and lack a coherent organization, limiting a clear understanding of their principles, distinctions, and practical potential. This survey fills this gap by providing a comprehensive overview of these data-driven methods for both deterministic and stochastic dynamical systems. We structure the literature around three main methodological pillars in formal methods: (in)finite-abstraction-based techniques, functional certificate approaches, such as control barrier certificates, and compositional methods. For each of these approaches, we classify the resulting data-driven guarantees into three main categories: (i) statistical guarantees grounded in probably approximately correct and scenario-based frameworks, (ii) guarantees derived from Lipschitz continuity, and (iii) guarantees exploiting structural properties. While the literature on deterministic systems is considerably richer, we also devote particular attention to the stochastic counterpart, highlighting the inherent differences and challenges that arise compared to the deterministic case.",
@@ -5859,7 +6729,7 @@
       "Zhe Jiang"
     ],
     "categories": [],
-    "content_hash": "8dbaf6c3e0f9a81d5c1494895031c088c8aded5fc944be4c13aa25f05601a5f2",
+    "content_hash": "fae29878472801ca548ed2e7d0e062019c6d4eba09cc80fd2f33b84b140d15a9",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1145/3770743.3804273",
     "evidence_level": "abstract",
@@ -5867,7 +6737,7 @@
     "first_seen": "2026-11-08",
     "id": "openalex-w7172559937",
     "included": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-08",
     "matched_queries": [
       "OpenAlex: RISC-V RTL fuzzing differential testing",
       "OpenAlex: transient execution RTL fuzzing"
@@ -5882,7 +6752,7 @@
     "relevance_score": 2,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 6,
+    "seen_count": 7,
     "source": "OpenAlex",
     "source_categories": [
       "Debugging",
@@ -5908,7 +6778,7 @@
     "source_id": "https://openalex.org/W7172559937",
     "title": "Prelude: Priming-Guided State Reconstruction for Efficient FPGA Processor Debugging",
     "title_key": "prelude priming guided state reconstruction for efficient fpga processor debugging",
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "url": "https://doi.org/10.1145/3770743.3804273",
     "venue": "ACM/IEEE Design Automation Conference (DAC)"
   },
@@ -7387,6 +8257,73 @@
     "updated": "2026-06-18",
     "url": "http://arxiv.org/abs/2606.19795v1",
     "venue": "arXiv"
+  },
+  {
+    "abstract": "Analog circuits play a vital role in electronic design and are key in connecting digital circuits with the physical environment. Ensuring the accuracy and reliability of analog circuit simulation tools (i.e., Simulation Program with Integrated Circuit Emphasis (SPICE)) is crucial; any errors in analog circuit simulation tools may lead to defects in analog circuit design, which may cause major problems and losses in the design and production process. Due to the lack of complete and unified specifications for analog circuit design, existing simulation tool testing works face the challenge of how to generate more effective analog circuits and improve test efficiency. To overcome these challenges, we propose a new fuzz testing method called SpiceFuzz, which is the first to use training-free LLMs to generate effective and diverse SPICE netlists to test SPICE simulators. First, SpiceFuzz combines carefully constructed mutation prompts with a flow with feedback to automatically generate effective analog circuits. Then, SpiceFuzz guides mutation selection by memorizing the historical selections and their results, thereby selecting mutations that are more likely to trigger bugs for the specific analog circuits. Finally, the differential testing component compares the simulation results of generated SPICE netlists to find potential bugs in the simulators. Experimental results show that SpiceFuzz outperforms the state-of-the-art methods, in terms of the number and simulation success rate of SPICE netlists generated. Meanwhile, in one month, SpiceFuzz reports 12 discovered bugs in NgSPICE and LtSPICE, 7 of which are confirmed by the developers.",
+    "analysis": {},
+    "authors": [
+      "Zhilei Ren",
+      "Huijiang Liu",
+      "Shikai Guo",
+      "Yi Guo",
+      "Xiaochen Li",
+      "He Jiang"
+    ],
+    "categories": [],
+    "content_hash": "b5933538407cfa3f86df95f8eb29461bfbde2b709c045a9a5e62c696a84eb4f2",
+    "curation_status": "excluded",
+    "doi": "https://doi.org/10.1145/3797154",
+    "evidence_level": "abstract",
+    "exclusion_reason": "verification/fuzzing method: fuzz, differential testing; missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7134838629",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: transient execution RTL fuzzing"
+    ],
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3797154",
+    "primary_category": "",
+    "published": "2026-06-14",
+    "relevance_reasons": [
+      "verification/fuzzing method: fuzz, differential testing",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Spice",
+      "Computer science",
+      "Analogue electronics",
+      "Electronic circuit simulation",
+      "Fuzz testing",
+      "Circuit design",
+      "Electronic circuit",
+      "Design flow",
+      "Electronic circuit design",
+      "Mixed-signal integrated circuit",
+      "Electronic engineering",
+      "Design layout record",
+      "Circuit extraction",
+      "Computer engineering",
+      "Reliability (semiconductor)",
+      "Integrated circuit",
+      "Key (lock)",
+      "Integrated circuit design",
+      "Digital electronics",
+      "Simulation",
+      "Physical design",
+      "Design for testing"
+    ],
+    "source_id": "https://openalex.org/W7134838629",
+    "title": "SpiceFuzz: LLM-Based Fuzzing for Spice Circuit Simulator Tools Bug Detection",
+    "title_key": "spicefuzz llm based fuzzing for spice circuit simulator tools bug detection",
+    "updated": "2026-12-07",
+    "url": "https://doi.org/10.1145/3797154",
+    "venue": "ACM Transactions on Design Automation of Electronic Systems"
   },
   {
     "abstract": "Memory safety is a critical issue in embedded systems. Although high-level languages like MicroPython simplify IoT development, their C-based runtimes remain vulnerable to memory errors triggered by Python code or native extensions. The CHERI (Capability Hardware Enhanced RISC Instructions) architecture offers hardware-enforced memory safety, but its effectiveness for exposing latent bugs in real-world interpreters has not yet been fully explored. We present diffCHERI:FruitFly, a novel differential testing framework for systematically uncovering memory defects in MicroPython across conventional (x86/ARM) and CHERI-enabled (Arm Morello) platforms. We mine historic vulnerabilities from diverse Python runtimes to extract recurring stress patterns, then use a large language model to generate new test programs, and apply Concrete Syntax Tree (CST) mutation to diversify inputs.",
@@ -9554,6 +10491,47 @@
     "venue": "arXiv"
   },
   {
+    "abstract": "Large multilingual knowledge bases expose temporally diverse information, yet retrieval quality remains sensitive to lexical variation and cross-lingual terminology shifts. We develop and evaluate MTRACE (Multilingual Temporal Retrieval-Augmented Generation with evidence grounding), a pipeline designed to test whether query expansion and multi-query fusion mitigate vocabulary mismatch in temporally layered text corpora, on the French and English subsets of MIRACL. Our approach integrates: (i) semantic query expansion (SQE) and multi-query fusion via Reciprocal Rank Fusion (RRF), targeting retrieval stability under query variation; (ii) a generation prompt enforcing strict grounding in retrieved evidence and explicit abstention when evidence is insufficient; and (iii) a modular architecture enabling systematic component evaluation. Ablation studies on Named Entity Recognition (NER) and embedding model selection demonstrate the importance of syntactic coherence in entity extraction and of self-retrieval and efficiency measurements for retriever selection. Our end-to-end evaluation over 50 constructed queries shows faithful answers for well-supported queries, correct abstention on unanswerable questions, and no re-scored similarity gains from multi-query fusion over single-query dense retrieval. By scoping our claims to a clean, text-only baseline, we separate these effects from OCR-noise confounds; direct measurement of diachronic lexical drift is left to future work. Code and configurations are available at \\url{https://anonymous.4open.science/r/MIRAGE-8EAA/",
+    "analysis": {},
+    "authors": [
+      "Souhail Bakkali",
+      "Anthony Mudet"
+    ],
+    "categories": [],
+    "content_hash": "2b8d73545abbe8ba2fa20648c235f5da24caeb2c9ec333e9f5de3848e0986669",
+    "curation_status": "excluded",
+    "doi": "",
+    "evidence_level": "abstract",
+    "exclusion_reason": "missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "semantic-scholar-658e50388fbdbc1e2a7f93a634f7e0ee90e64c07",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "Semantic Scholar: cache coherence directed test generation"
+    ],
+    "pdf_url": "",
+    "primary_category": "",
+    "published": "2025-12-14",
+    "relevance_reasons": [
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 0,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "Semantic Scholar",
+    "source_categories": [
+      "Computer Science"
+    ],
+    "source_id": "658e50388fbdbc1e2a7f93a634f7e0ee90e64c07",
+    "title": "MTRACE: Multilingual Retrieval-Augmented Generation for Temporally Diverse Text Corpora",
+    "title_key": "mtrace multilingual retrieval augmented generation for temporally diverse text corpora",
+    "updated": "",
+    "url": "https://www.semanticscholar.org/paper/658e50388fbdbc1e2a7f93a634f7e0ee90e64c07",
+    "venue": "未记录"
+  },
+  {
     "abstract": "The rise of specialized hardware and high-level domain-specific languages (DSLs) in the tensor domain has created new optimization challenges. First, a legacy code gap emerges, as vast amounts of code written in low-level languages like C cannot leverage modern accelerators. Second, an optimization gap exists because compilers for modern tensor DSLs rely on incomplete optimization rules, failing to achieve the full available performance. Manually addressing either of these gaps is an error-prone and unsustainable engineering effort. This thesis demonstrates that program synthesis techniques offer a powerful, automated way to address both challenges. It presents a series of such methods in order to lift numeric programs from legacy codebases to high-level tensor DSLs and subsequently, to transform high-level tensor DSL programs into computationally more efficient equivalents. The first method, MlirSynth shows the feasibility of program synthesis in the tensor DSL domain, using enumerative search to automatically lift programs from C to high-level dialects in the MLIR compiler infrastructure, resulting in significant geometric mean speedups of 3.4x on CPUs and 21.6x on TPUs over traditional compilation approaches. Second, to overcome the scalability and correctness limitations of MlirSynth's enumerative search, TENSORIZE introduces a novel top-down, symbolic program synthesis algorithm. By using a symbolic trace of the source program as a specification and recursively simplifying it with automatically generated tensor DSL program sketches, TENSORIZE achieves synthesis times that are orders of magnitude faster than prior work. This enables lifting of more complex programs, while guaranteeing correctness by construction. The third method, STENSO extends TENSORIZE's scalable program synthesis method from program lifting to superoptimization. Given a tensor DSL program, STENSO systematically explores the space of semantically equivalent programs, using a cost model and branch-and-bound algorithm to efficiently synthesize the highly optimized implementations. STENSO discovers powerful non-obvious optimizations that are missed by leading tensor compilers, resulting in geometric mean speedups of 3.8x over NumPy and 1.6x over JAX and PyTorch Inductor. In summary, this thesis presents program synthesis as a scalable and practical method for tensor program optimization. The developed techniques bridge the gap between legacy code and modern hardware, and the gap that rule-based systems leave when compiling high-level programs, enabling software to fully exploit the available performance on modern hardware.",
     "analysis": {},
     "authors": [
@@ -11688,6 +12666,70 @@
     "venue": "Design Automation Conference"
   },
   {
+    "abstract": "Modern processors implement sophisticated performance optimizations, such as out-of-order execution and speculation, that expose programs to so-called transient execution attacks. So far, such attacks rely on specific on-chip covert channels (e.g., cache timing), instilling the hope that they can be thwarted by closing or weakening these channels. In this paper, we consider the inevitable physical side effects of transient execution. We focus on electromagnetic (EM) emanations produced by the processor and develop two lightweight and accurate EM channels to extract secret bits from the transient window. We propose SpectrEM, a Spectre variant for embedded devices exposed to physical access by an attacker. While it assumes a physical adversary, it does not fundamentally require code execution, expanding its applicability in the embedded world. We evaluate SpectrEM on an Arm Cortex-A72, leaking up to 366 bits per second at a bit error rate as low as 0.008%. To our knowledge, this is the first practical demonstration of physical transient execution attacks.",
+    "analysis": {},
+    "authors": [
+      "Jesse De Meulemeester",
+      "Antoon Purnal",
+      "Lennert Wouters",
+      "Arthur Beckers",
+      "Ingrid M.R. Verbauwhede"
+    ],
+    "categories": [
+      "Microarchitectural Security Testing"
+    ],
+    "content_hash": "b7dcea937f632899532cfc728592607bd60afaace7f822b2a8c61df95927ea1d",
+    "curation_status": "excluded",
+    "doi": "",
+    "evidence_level": "abstract",
+    "exclusion_reason": "hardware/processor object: processor; security relevance: transient execution; missing object-method conjunction",
+    "first_seen": "2026-12-08",
+    "id": "openalex-w7034173371",
+    "included": false,
+    "last_seen": "2026-12-08",
+    "matched_queries": [
+      "OpenAlex: multi-hart RISC-V fuzzing"
+    ],
+    "pdf_url": "https://www.usenix.org/system/files/usenixsecurity23-de-meulemeester.pdf",
+    "primary_category": "Microarchitectural Security Testing",
+    "published": "2023-08-09",
+    "relevance_reasons": [
+      "hardware/processor object: processor",
+      "security relevance: transient execution",
+      "missing object-method conjunction"
+    ],
+    "relevance_score": 2,
+    "relevance_tier": "D",
+    "scope": "excluded",
+    "seen_count": 1,
+    "source": "OpenAlex",
+    "source_categories": [
+      "Transient (computer programming)",
+      "Computer science",
+      "Focus (optics)",
+      "Code (set theory)",
+      "Key (lock)",
+      "Cache",
+      "Embedded system",
+      "Closing (real estate)",
+      "Covert channel",
+      "Computer hardware",
+      "Covert",
+      "Side channel attack",
+      "Transient analysis",
+      "Physical system",
+      "Source code",
+      "Decoding methods",
+      "Physical layer"
+    ],
+    "source_id": "https://openalex.org/W7034173371",
+    "title": "SpectrEM: Exploiting Electromagnetic Emanations During Transient Execution",
+    "title_key": "spectrem exploiting electromagnetic emanations during transient execution",
+    "updated": "2026-12-06",
+    "url": "https://openalex.org/W7034173371",
+    "venue": "USENIX Security Symposium"
+  },
+  {
     "abstract": "Safety-critical domains, such as automotive, space, and robotics, are adopting increasingly powerful multicores with abundant hardware shared resources for higher performance and efficiency. However, mutual interference due to parallel operation within the SoC must be properly validated. Recently, the SafeTI traffic injector has been released and integrated in a homogeneous RISC-V multicore for testing, otherwise untestable casuistic for software-only solutions. This paper introduces some enhancements performed on the SafeTI, which include internal pipelining for higher-rate traffic injection, and its tailoring to multiple interfaces, as well as its integration in a more powerful heterogeneous RISC-V multicore based on Gaisler's technology for the space domain.",
     "analysis": {},
     "authors": [
@@ -12540,7 +13582,7 @@
       "Bryan Bonnici"
     ],
     "categories": [],
-    "content_hash": "5f0f7fb7a7f7455b79b54b0a9eff94ea46551e9cf391c25d8af00c8888a2910d",
+    "content_hash": "2c3c0d17a00f7936ae41fd750c3f357512624238997cfbc912f8715640a02459",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.32920/ryerson.14655987",
     "evidence_level": "abstract",
@@ -12548,7 +13590,7 @@
     "first_seen": "2026-09-08",
     "id": "openalex-w4244531942",
     "included": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-08",
     "matched_queries": [
       "OpenAlex: multi-hart RISC-V fuzzing"
     ],
@@ -12561,7 +13603,7 @@
     "relevance_score": 0,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 6,
+    "seen_count": 7,
     "source": "OpenAlex",
     "source_categories": [
       "Exoskeleton",
@@ -12583,7 +13625,7 @@
     "source_id": "https://openalex.org/W4244531942",
     "title": "Design and development of hardware platform for fully-assistive lower leg exoskeleton",
     "title_key": "design and development of hardware platform for fully assistive lower leg exoskeleton",
-    "updated": "2026-11-25",
+    "updated": "2026-12-05",
     "url": "https://doi.org/10.32920/ryerson.14655987",
     "venue": "未记录"
   },
@@ -13166,7 +14208,7 @@
       "Kevin R. B. Butler"
     ],
     "categories": [],
-    "content_hash": "b15dbc2d51e29cc4901eb19538bf9ea5b3b40d1be42236cc8fd5193d5b4c84db",
+    "content_hash": "7a2fbdd0e04a39ba2f16a6c91bbcffba002d973ca32141cc6bce348d7b576fe1",
     "curation_status": "excluded",
     "doi": "https://doi.org/10.1109/sp.2019.00041",
     "evidence_level": "abstract",
@@ -13174,7 +14216,7 @@
     "first_seen": "2026-07-22",
     "id": "openalex-w2974742226",
     "included": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-08",
     "matched_queries": [
       "OpenAlex: multi-hart RISC-V fuzzing"
     ],
@@ -13188,7 +14230,7 @@
     "relevance_score": 1,
     "relevance_tier": "D",
     "scope": "excluded",
-    "seen_count": 12,
+    "seen_count": 13,
     "source": "OpenAlex",
     "source_categories": [
       "Computer science",
@@ -13213,7 +14255,7 @@
     "source_id": "https://openalex.org/W2974742226",
     "title": "LBM: A Security Framework for Peripherals within the Linux Kernel",
     "title_key": "lbm a security framework for peripherals within the linux kernel",
-    "updated": "2026-11-25",
+    "updated": "2026-12-07",
     "url": "https://doi.org/10.1109/sp.2019.00041",
     "venue": "IEEE Symposium on Security and Privacy (S&P)"
   },

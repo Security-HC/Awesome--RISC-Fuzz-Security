@@ -2,7 +2,7 @@
 
 ## 基本信息
 
-- 作者：M. Elver、V. Nagarajan
+- 作者：Marco Elver、V. Nagarajan
 - 发表日期：2016-03-12
 - 会议/期刊：International Symposium on High-Performance Computer Architecture
 - 主分类：多 Hart、内存一致性与缓存一致性

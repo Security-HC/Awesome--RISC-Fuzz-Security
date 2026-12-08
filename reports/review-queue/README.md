@@ -1,9 +1,10 @@
 # 待人工复核
 
-共 71 篇。该列表不进入主 README。
+共 73 篇。该列表不进入主 README。
 
 | 日期 | 论文 | 分数 | 自动判断依据 |
 |---|---|---:|---|
+| 2026-12-02 | [Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints](http://arxiv.org/abs/2612.03410v1) | 4 | hardware/processor object: risc-v, processor, rtl；verification/fuzzing method: fuzz, verification, model checking |
 | 2026-11-23 | [Translation Validation of SystemVerilog-to-SystemC RTL Conversion by Reading the Generated C++](http://arxiv.org/abs/2611.31674v1) | 4 | hardware/processor object: rtl, verilog, systemverilog；verification/fuzzing method: validation |
 | 2026-11-19 | [From FIPS to FPGA with LLM Agents: Measuring What Tests and Reviews Miss in Post-Quantum Cryptographic Hardware](http://arxiv.org/abs/2611.25339v1) | 4 | hardware/processor object: rtl；verification/fuzzing method: verification |
 | 2026-11-18 | [MicroAssert: Microarchitecture-Aware Structured Assertion Generation for CPU Verification](http://arxiv.org/abs/2611.24872v1) | 4 | hardware/processor object: risc-v, cpu, microarchitecture, microarchitectural；verification/fuzzing method: coverage-guided, verification, mutation testing |
@@ -31,6 +32,7 @@
 | 2026-04-10 | [From Indiscriminate to Targeted: Functionally Critical Signal-Driven Assertion Generation using LLMs for Efficient RTL Verification](http://arxiv.org/abs/2604.08932v2) | 4 | hardware/processor object: cpu, rtl；verification/fuzzing method: verification, mutation testing |
 | 2026-03-19 | [DeepVerifier: Learning to Update Test Sequences for Coverage-Guided Verification](https://doi.org/10.1145/3721133) | 4 | hardware/processor object: risc-v, processor, soc；verification/fuzzing method: test generation, coverage-guided, verification |
 | 2026-03-05 | [Challenges and Design Considerations for Finding CUDA Bugs Through GPU-Native Fuzzing](http://arxiv.org/abs/2603.05725v1) | 4 | hardware/processor object: cpu；verification/fuzzing method: fuzz |
+| 2026-02-22 | [Bug or Noise? Automated Attribution of Quantum Program Failures on Real Hardware](http://arxiv.org/abs/2602.21253v5) | 4 | hardware/processor object: processor；verification/fuzzing method: fuzz, bug injection |
 | 2025-12-01 | [OntoMetric: An Ontology-Driven LLM-Assisted Framework for Automated ESG Metric Knowledge Graph Generation](https://www.semanticscholar.org/paper/534f308e0feef5bc1a9c5cc53103fbc20b4a0c11) | 4 | hardware/processor object: soc；verification/fuzzing method: verification, validation |
 | 2025-10-12 | [A Verified High-Performance Composable Object Library for Remote Direct Memory Access (Extended Version)](http://arxiv.org/abs/2510.10531v1) | 4 | hardware/processor object: cpu, memory consistency；verification/fuzzing method: verification |
 | 2025-09-28 | [AssertGen: Enhancement of LLM-aided Assertion Generation through Cross-Layer Signal Bridging](http://arxiv.org/abs/2509.23674v1) | 4 | hardware/processor object: rtl, verilog, systemverilog；verification/fuzzing method: verification, mutation testing |

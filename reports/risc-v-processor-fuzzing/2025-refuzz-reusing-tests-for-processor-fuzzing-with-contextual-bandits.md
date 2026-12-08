@@ -2,22 +2,22 @@
 
 ## 基本信息
 
-- 作者：Chen Chen、Zaiyan Xu、Mohamadreza Rostami、David Liu、Dileep M. Kalathil、Ahmad‐Reza Sadeghi、Jeyavijayan Rajendran
-- 发表日期：2026-01-01
-- 会议/期刊：Network and Distributed System Security Symposium
+- 作者：Chen Chen、Zaiyan Xu、Mohamadreza Rostami、David Liu、Dileep Kalathil、Ahmad-Reza Sadeghi、Jeyavijayan Rajendran
+- 发表日期：2025-12-04
+- 会议/期刊：arXiv
 - 主分类：RISC-V 处理器 Fuzzing
 - 相关性：A·直接相关（score=100）
 - 证据等级：全文核验
 - 全文状态：已完成
 - 标签：RISC-V Processor Fuzzing、Coverage, Oracles & Fuzzing Methodology
 - 纳入依据：manual direct seed title
-- 论文页面：[https://doi.org/10.14722/ndss.2026.240118](https://doi.org/10.14722/ndss.2026.240118)
-- PDF：[https://doi.org/10.14722/ndss.2026.240118](https://doi.org/10.14722/ndss.2026.240118)
+- 论文页面：[http://arxiv.org/abs/2512.04436v2](http://arxiv.org/abs/2512.04436v2)
+- PDF：[https://arxiv.org/pdf/2512.04436v2](https://arxiv.org/pdf/2512.04436v2)
 - 分析模式：DeepSeek 全文分析：deepseek-v4-flash；PDF 全文共 18 页，提取 100000 字符
 
 ## 摘要
 
-Processor designs rely on iterative modifications and reuse well-established designs. However, this reuse of prior designs also leads to similar vulnerabilities across multiple processors. As processors grow increasingly complex with iterative modifications, efficiently detecting vulnerabilities from modern processors is critical. Inspired by software fuzzing, hardware fuzzing has recently demonstrated its effectiveness in detecting processor vulnerabilities. Yet, to our best knowledge, existing processor fuzzers fuzz each design individually, lacking the capability to understand known vulnerabilities in prior processors to finetune fuzzing to identify similar or new variants of vulnerabilities. To address this gap, we present ReFuzz, an adaptive fuzzing framework that leverages contextual bandit to reuse highly effective tests from prior processors to fuzz a processor-undertest (PUT) within a given ISA.By intelligently mutating tests that trigger vulnerabilities in prior processors, ReFuzz detects similar and new variants of vulnerabilities in PUTs.ReFuzz uncovered three new security vulnerabilities and two new functional bugs. ReFuzz detected one vulnerability by reusing a test that triggers a known vulnerability in a prior processor. One functional bug exists across three processors that share design modules. The second bug has two variants. Additionally, ReFuzz reuses highly effective tests to enhance efficiency in coverage, achieving an average 511.23×coverage speedup and up to 9.33% more total coverage, compared to existing fuzzers.
+Processor designs rely on iterative modifications and reuse well-established designs. However, this reuse of prior designs also leads to similar vulnerabilities across multiple processors. As processors grow increasingly complex with iterative modifications, efficiently detecting vulnerabilities from modern processors is critical. Inspired by software fuzzing, hardware fuzzing has recently demonstrated its effectiveness in detecting processor vulnerabilities. Yet, to our best knowledge, existing processor fuzzers fuzz each design individually, lacking the capability to understand known vulnerabilities in prior processors to fine-tune fuzzing to identify similar or new variants of vulnerabilities. To address this gap, we present ReFuzz, an adaptive fuzzing framework that leverages contextual bandit to reuse highly effective tests from prior processors to fuzz a processor-under-test (PUT) within a given ISA. By intelligently mutating tests that trigger vulnerabilities in prior processors, ReFuzz effectively detects similar and new variants of vulnerabilities in PUTs. ReFuzz uncovered three new security vulnerabilities and two new functional bugs. ReFuzz detected one vulnerability by reusing a test that triggers a known vulnerability in a prior processor. One functional bug exists across three processors that share design modules. The second bug has two variants. Additionally, ReFuzz reuses highly effective tests to enhance efficiency in coverage, achieving an average 511.23x coverage speedup and up to 9.33% more total coverage, compared to existing fuzzers.
 
 ## 研究问题
 
